@@ -1,0 +1,1511 @@
+[
+{"_comment": "Kategorie MISC - Technische Gestaltung   -   0-999"},
+
+	{
+		"styleId": "S-00000",
+		"rules": [{
+			"style": {
+				"polygonStrokeColor": [0, 0, 0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [256, 256, 256, 0.6],
+				"legendValue": ""
+			}
+		}]
+	},
+	
+	{
+		"styleId": "S-00010_WFS",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [0,0,0, 0]
+			}
+		  }
+		]
+	},
+	
+	{
+		"styleId": "S-00100",
+		"rules": [{
+			"style": {
+				"type": "icon",
+				"imageName": "bildmittelpunkt.png",
+				"imageScale": 0.5,
+				"clusterImageName": "bildmittelpunkt.png",
+				"clusterImageScale": 0.5,
+				"clusterTextType": "none",
+				"legendValue": "Bildmittelpunkt"
+			}
+		}]
+	},
+	
+{"_comment": "Kategorie Bevölkerung und Gesellschaft   -   1000-1999"},
+
+
+{"_comment": "Kategorie Bildung, Kultur, Sport         -   2000-2999"},
+
+
+{"_comment": "Kategorie Gesundheit                     -   3000-3999"},
+
+
+{"_comment": "Kategorie Justiz, Rechtssystem und öfftl. Sicherheit  -   4000-4999"},
+
+
+{"_comment": "Kategorie Regierung und öfftl. Sektor     -   5000-5999"},
+
+
+{"_comment": "Kategorie Stadtentwicklung und Wohnen     -   6000-6999"},
+{"_comment": "Kategorie Stadtentwicklung und Wohnen > ALKIS -   6000-6049"},
+	
+	{
+		"styleId": "S-06003",
+		"rules": [
+		  {
+			"conditions":{
+				"properties": {
+					"grenze": "landes"
+				  }
+			},
+			"style": {
+				"lineStrokeColor": [255,100,250, 1],
+				"lineStrokeWidth": 8,			
+				"lineStrokeCap": "round",
+				"lineStrokeDash": [20,8,3,8,3,8,20,8],
+				"legendValue": "Landesgrenze"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"grenze": "bezirk"
+				  }
+			},
+			"style": {
+				"lineStrokeColor": [228,80,255, 1],
+				"lineStrokeWidth": 7,			
+				"lineStrokeCap": "round",
+				"lineStrokeDash": [20,8,3,8,20,8],
+				"legendValue": "Bezirksgrenze"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"grenze": "ortsteil"
+				  }
+			},
+			"style": {
+				"lineStrokeColor": [255,30,255, 0.8],
+				"lineStrokeWidth": 6,			
+				"lineStrokeCap": "round",
+				"legendValue": "Ortsteilsgrenze"
+			}
+		  }
+		]
+	},
+	
+	{
+		"styleId": "S-06004",
+		"rules": [{
+			"style": {
+				"polygonStrokeColor": [0, 0, 0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [0, 0, 0, 0],
+				"labelField": "nam",
+				"textFillColor": [255,30,255, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 2,
+				"legendValue": ""
+			}
+		}]
+	},
+
+	{
+		"styleId": "S-06005",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [{
+			"conditions":{
+				"properties": {
+					"namgem": "Spandau"
+				}
+			},
+			"style": {
+				"polygonStrokeColor": [50,50,50, 1],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [0, 0, 0, 0],				
+				"polygonStrokeCap": "round",
+				"legendValue": "Flurstück"
+			}
+		}]
+	},
+
+{"_comment": "Kategorie Stadtentwicklung und Wohnen > Bodenrichtwerte -   ab 6050-6099"},
+
+	{
+		"styleId": "S-06006",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [{
+			"style": {
+				"polygonStrokeColor": [120,120,120, 1],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [0, 0, 0, 0.3],				
+				"polygonStrokeCap": "round",
+				"legendValue": "Gebäude"
+			}
+		}]
+	},
+
+	{
+		"styleId": "S-06058",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [{
+			"style": {
+				"polygonStrokeColor": [255,0,0, 1],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [255,0,0, 0.5],				
+				"polygonStrokeCap": "round",
+				"legendValue": "Bodenrichtwerte 2022"
+			}
+		}]
+	},
+
+	{
+		"styleId": "S-06061",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [{
+			"style": {
+				"polygonStrokeColor": [255,0,0, 1],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [255,0,0, 0.5],				
+				"polygonStrokeCap": "round",
+				"legendValue": "Bodenrichtwerte 2025"
+			}
+		}]
+	},
+
+{"_comment": "Kategorie Stadtentwicklung und Wohnen > Bebauungspläne -   ab 6100-6109"},
+
+	{
+		"styleId": "S-06100",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [{
+			"conditions":{
+				"properties": {
+					"Bezirk": "05 - Spandau"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [95,98,175, 1],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [95,98,175, 0.5],				
+				"polygonStrokeCap": "round",
+				"labelField": "Planname",
+				"textFillColor": [95,98,175, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 2,
+				"legendValue": "Bebauungspläne, im Verfahren"
+			}
+		}]
+	},
+
+	{
+		"styleId": "S-06101",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [{
+			"conditions":{
+				"properties": {
+					"Bezirk": "05 - Spandau"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [218,109,109, 1],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [218,109,109, 0.5],				
+				"polygonStrokeCap": "round",
+				"labelField": "Planname",
+				"textFillColor": [218,109,109, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 2,
+				"legendValue": "Bebauungspläne, festgesetzt"
+			}
+		}]
+	},
+
+	{
+		"styleId": "S-06102",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [{
+			"conditions":{
+				"properties": {
+					"Bezirk": "05 - Spandau"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [163,163,163, 1],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [163,163,163, 0.5],				
+				"polygonStrokeCap": "round",
+				"labelField": "Planname",
+				"textFillColor": [163,163,163, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 2,
+				"legendValue": "Bebauungspläne, außer Kraft gesetzt"
+			}
+		}]
+	},
+
+{"_comment": "Kategorie Stadtentwicklung und Wohnen > Denkmalkarte -   ab 6110-6125"},
+
+	{
+		"styleId": "S-06110",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"conditions":{
+				"properties": {
+					"typ": "Baudenkmal"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [255,102,102, 1],
+				"polygonStrokeWidth": 2,
+				"polygonFillColor": [255,102,102, 0.6],
+				"polygonStrokeCap": "round"
+			}
+		  }
+		]
+	},
+	{
+		"styleId": "S-06111",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"conditions":{
+				"properties": {
+					"typ": "Bodendenkmal"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [0,0,0, 1],
+				"polygonStrokeWidth": 3,
+				"polygonFillColor": [0, 0, 0, 0.6],
+				"polygonStrokeCap": "round"
+			}
+		  }
+		]
+	},
+	{
+		"styleId": "S-06112",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"conditions":{
+				"properties": {
+					"typ": "Ensemble"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [255,194,194, 1],
+				"polygonStrokeWidth": 2,
+				"polygonFillColor": [255,194,194, 0.6],	
+				"polygonStrokeCap": "round"
+			}
+		  }
+		]
+	},
+	{
+		"styleId": "S-06113",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"conditions":{
+				"properties": {
+					"typ": "Gartendenkmal"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [226,255,194, 1],
+				"polygonStrokeWidth": 2,
+				"polygonFillColor": [226,255,194, 0.6],		
+				"polygonStrokeCap": "round"
+			}
+		  }
+		]
+	},
+	{
+		"styleId": "S-06114",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"conditions":{
+				"properties": {
+					"typ": "Gesamtanlage"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [255,150,130, 1],
+				"polygonStrokeWidth": 2,
+				"polygonFillHatch": {
+					"pattern": "diagonal",
+					"lineWidth": 4,
+					"size": 25,
+					"backgroundColor": [255,150,130, 0.2],
+					"patternColor": [255,150,130, 0.6]
+				},	
+				"polygonStrokeCap": "round"
+			}
+		  }
+		]
+	},
+
+{"_comment": "Kategorie Stadtentwicklung und Wohnen > der Rest -   ab 6126-6999"},
+
+	{
+		"styleId": "S-06129",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "1"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [239,226,39, 1],
+				"legendValue": "Dorfgebiet"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "2"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [239,246,182, 1],
+				"legendValue": "reines Wohngebiett"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "3"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [250,189,91, 1],
+				"legendValue": "allgemeines Wohngebiet"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "4"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [238,161,208, 1],
+				"legendValue": "gemischtes Gebiet"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "5"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [208,201,201, 1],
+				"legendValue": "beschränktes Arbeitsgebiet"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "6"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [139,149,153, 1],
+				"legendValue": "reines Arbeitsgebiet"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "7"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [83,25,24, 1],
+				"legendValue": "Kerngebiet"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "8"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [179,223,175, 1],
+				"legendValue": "Baulandreserve"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "9"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [209,104,34, 1],
+				"legendValue": "besondere Zweckbestimmung"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "10"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [27,156,23, 1],
+				"legendValue": "Nichtbaugebiet"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "11"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [27,96,17, 1],
+				"legendValue": "Waldgebiet"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "12"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [89,207,230, 1],
+				"legendValue": "Wasser"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "13"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0],
+				"polygonStrokeWidth": 2,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0,0],
+									[0,1]
+								]
+							},
+							{
+								"type": "line",
+								"parameters": [
+									[0,0],
+									[1,0]
+								]
+							}
+						]
+					},
+					"lineWidth": 3,
+					"size": 25,
+					"backgroundColor": [170,110,241, 1],
+					"patternColor": [115,75,164, 1]
+				},
+				"legendValue": "Bahn"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"ANWert": "14"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [0,0,0, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0,1],
+									[1,0]
+								]
+							}
+						]
+					},
+					"lineWidth": 3,
+					"size": 25,
+					"backgroundColor": [0, 0, 0, 0],
+					"patternColor": [0,0,0, 1]
+				},
+				"legendValue": "Weiße Fläche"
+			}
+		  }
+		]
+	},
+
+	{
+		"styleId": "S-06129_Buf",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"conditions":{
+				"properties": {
+					"MNWert": "1"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [35,228,35, 1],
+				"polygonStrokeWidth": 6,		
+				"polygonStrokeCap": "round",
+				"polygonFillColor": [0,0,0, 0],
+				"legendValue": "II/1 - 2 - 0,1 - 0,2 - 0,8"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"MNWert": "2"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [109,47,6, 1],
+				"polygonStrokeWidth": 6,		
+				"polygonStrokeCap": "round",
+				"polygonFillColor": [0,0,0, 0],
+				"legendValue": "II/2 - 2 - 0,2 - 0,4 - 1,6"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"MNWert": "3"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [35,35,230, 1],
+				"polygonStrokeWidth": 6,		
+				"polygonStrokeCap": "round",
+				"polygonFillColor": [0,0,0, 0],
+				"legendValue": "II/3 - 2 - 0,3 - 0,6 - 2,4"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"MNWert": "4"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [230,35,35, 1],
+				"polygonStrokeWidth": 6,		
+				"polygonStrokeCap": "round",
+				"polygonFillColor": [0,0,0, 0],
+				"legendValue": "III/3 - 3 - 0,3 - 0,9 - 3,6"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"MNWert": "5"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [199,129,50, 1],
+				"polygonStrokeWidth": 6,		
+				"polygonStrokeCap": "round",
+				"polygonFillColor": [0,0,0, 0],
+				"legendValue": "IV/3 - 4 - 0,3 - 1,2 - 4,8"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"MNWert": "6"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [237,251,45, 1],
+				"polygonStrokeWidth": 6,		
+				"polygonStrokeCap": "round",
+				"polygonFillColor": [0,0,0, 0],
+				"legendValue": "V/3 - 5 - 0,3 - 1,5 - 6,0"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"MNWert": "7"
+				  }
+			},		  
+			"style": {
+				"polygonStrokeColor": [255,151,77, 1],
+				"polygonStrokeWidth": 6,		
+				"polygonStrokeCap": "round",
+				"polygonFillColor": [0,0,0, 0],
+				"legendValue": "6 - / - 0,6 - / - 8,4"
+			}
+		  }
+		]
+	},
+
+	{
+		"styleId": "S-06135",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+		  	"conditions":{
+				"properties": {
+					"bezirk": "Spandau"
+				 }
+			},
+			"style": {
+				"polygonStrokeColor": [0,100,0, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0,1],
+									[1,0]
+								]
+							}
+						]
+					},
+					"lineWidth": 3,
+					"size": 25,
+					"backgroundColor": [0, 0, 0, 0],
+					"patternColor": [0,100,0, 0.4]
+				},
+				"polygonStrokeCap": "round",
+				"labelField": "gebietsname",
+				"textFillColor": [0,100,0, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 3,
+				"textOffsetY": 0,
+				"textOffsetX": 0,
+				"legendValue": "Erhaltung der Zusammensetzung der Wohnbevölkerung"
+			}
+		  }
+		]
+	},
+
+	{
+		"styleId": "S-06136",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+		  	"conditions":{
+				"properties": {
+					"bezirk": "Spandau"
+				 }
+			},
+			"style": {
+				"polygonStrokeColor": [165,42,42, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0,0],
+									[1,1]
+								]
+							}
+						]
+					},
+					"lineWidth": 3,
+					"size": 25,
+					"backgroundColor": [0, 0, 0, 0],
+					"patternColor": [165,42,42, 0.4]
+				},
+				"polygonStrokeCap": "round",
+				"labelField": "gebietsname",
+				"textFillColor": [165,42,42, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 3,
+				"textOffsetY": 0,
+				"textOffsetX": 0,
+				"legendValue": "Erhaltung der städtebaulichen Eigenart"
+			}
+		  }
+		]
+	},
+
+	{
+		"styleId": "S-06146",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"conditions":{
+				"properties": {
+					"bezirk": "Spandau"
+				 }
+			},
+			"style": {
+				"polygonStrokeColor": [255,0,0, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [255,106,106, 0.8],
+				"polygonStrokeCap": "round",
+				"legendValue": "umfassendes Verfahren"
+			}
+		  }
+		]
+	},
+
+
+	{
+		"styleId": "S-06147",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"conditions":{
+				"properties": {
+					"bezirk": "Spandau"
+				 }
+			},
+			"style": {
+				"polygonStrokeColor": [255,0,0, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [255,215,0, 0.8],
+				"polygonStrokeCap": "round",
+				"legendValue": "vereinfachtes Verfahren"
+			}
+		  }
+		]
+	},
+
+
+
+{"_comment": "Kategorie Stadtraum                       -   7000-7999"},
+
+	{
+		"styleId": "S-07000",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"conditions":{
+				"properties": {
+					"bezname": "Spandau",
+					"wol": "einfach"
+				  }
+			},
+			"style": {
+				"circleRadius": 3.5,
+				"circleStrokeColor": [82,82,82, 1],
+				"circleStrokeWidth": 1,
+				"circleFillColor": [255,255,0, 0.9],
+				"legendValue": "einfache Wohnlage"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"bezname": "Spandau",
+					"wol": "mittel"
+				  }
+			},
+			"style": {
+				"circleRadius": 3.5,
+				"circleStrokeColor": [82,82,82, 1],
+				"circleStrokeWidth": 1,
+				"circleFillColor": [255,165,0, 0.9],
+				"legendValue": "mittlere Wohnlage"
+			}
+		  },
+		  {
+			"conditions":{
+				"properties": {
+					"bezname": "Spandau",
+					"wol": "gut"
+				  }
+			},
+			"style": {
+				"circleRadius": 3.5,
+				"circleStrokeColor": [82,82,82, 1],
+				"circleStrokeWidth": 1,
+				"circleFillColor": [255,127,80, 0.9],
+				"legendValue": "gute Wohnlage"
+			}
+		  }
+		]
+	},
+
+	{
+		"styleId": "S-07001",
+		"rules": [
+		  {
+			"conditions":{
+				"properties": {
+					"bez_name": "Spandau"
+				 }
+			},
+			"style": {
+				"circleRadius": 3,
+				"circleStrokeColor": [0, 0, 0, 0.7],
+				"circleStrokeWidth": 0.5,
+				"circleFillColor": [160,32,240, 0.7],
+				"legendValue": "Adressen Regionales Bezugssystem (RBS)"
+			}
+		  }
+		]
+	},
+
+
+	{
+		"styleId": "S-07002",
+		"rules": [
+		  {
+			"style": {
+				"polygonStrokeColor": [139,90,0, 0.8],
+				"polygonStrokeWidth": 3,
+				"polygonFillColor": [0, 0, 0, 0],				
+				"polygonStrokeCap": "round",
+				"labelField": "plz",
+				"textFillColor": [139,90,0, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 2,
+				"textOffsetY": 0,
+				"textOffsetX": 0,
+				"legendValue": ""				
+			}
+		  }
+		]
+	},
+
+
+{"_comment": "Kategorie Umwelt                          -   8000-8999"},
+
+	{
+		"styleId": "S-08000",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"style": {
+				"polygonStrokeColor": [125,38,205, 0.8],
+				"polygonStrokeWidth": 4,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0,1],
+									[1,0]
+								]
+							}
+						]
+					},
+					"lineWidth": 2,
+					"size": 25,
+					"backgroundColor": [0, 0, 0, 0],
+					"patternColor": [125,38,205, 0.8]
+				},
+				"labelField": "gebietsnummer",
+				"textFillColor": [125,38,205, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 3,
+				"legendValue": "FFH-Gebiete"				
+			}
+		  }
+		]
+	},
+
+	{
+		"styleId": "S-08001",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"style": {
+				"polygonStrokeColor": [255,127,36, 0.8],
+				"polygonStrokeWidth": 2,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0.25,0],
+									[0.25,1]
+								]
+							},
+							{
+								"type": "line",
+								"parameters": [
+									[0.75,0],
+									[0.75,1]
+								]
+							}
+						]
+					},
+					"lineWidth": 1,
+					"size": 25,
+					"backgroundColor": [0, 0, 0, 0],
+					"patternColor": [255,127,36, 0.8]
+				},				
+				"labelField": "teilgebiet_id",
+				"textFillColor": [255,127,36, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 3,
+				"legendValue": "Flächen mit spezieller Regelung"			
+			}
+		  }
+		]
+	},
+
+	{
+		"styleId": "S-08002",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"style": {
+				"polygonStrokeColor": [0,255,0, 0.8],
+				"polygonStrokeWidth": 2,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0.5,0],
+									[0.5,1]
+								]
+							}
+						]
+					},
+					"lineWidth": 2,
+					"size": 25,
+					"backgroundColor": [0, 0, 0, 0],
+					"patternColor": [0,255,0, 0.8]
+				},
+				"labelField": "gebietsnummer",
+				"textFillColor": [0,255,0, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 3,
+				"legendValue": "Geschützter Landschaftsbestandteil"					
+			}
+		  }
+		]
+	},
+	
+	{
+		"styleId": "S-08003",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"style": {
+				"polygonStrokeColor": [124,205,124, 0.8],
+				"polygonStrokeWidth": 2,
+				"polygonFillColor": [124,205,124, 0.2],
+				"polygonStrokeCap": "round",
+				"labelField": "gebietsnummer",
+				"textFillColor": [124,205,124, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 3,
+				"textOffsetY": 0,
+				"textOffsetX": 0,
+				"legendValue": "Landschaftsschutzgebiet"	
+			}
+		  }
+		]
+	},
+
+	{
+		"styleId": "S-08004",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"style": {
+				"polygonStrokeColor": [255,0,0, 0.8],
+				"polygonStrokeWidth": 4,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0,0.5],
+									[1,0.5]
+								]
+							}
+						]
+					},
+					"lineWidth": 2,
+					"size": 25,
+					"backgroundColor": [0, 0, 0, 0],
+					"patternColor": [255,0,0, 0.8]
+				},
+				"labelField": "gebietsnummer",
+				"textFillColor": [255,0,0, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 3,
+				"legendValue": "Naturdenkmal"					
+			}
+		  }
+		]
+	},
+
+	{
+		"styleId": "S-08005",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+		  	"conditions":{
+				"properties": {
+					"nd_art": "Baum"
+				  }
+			},
+			"style": {
+				"type": "icon",
+				"imageName": "Laubbaum.png",
+				"imageScale": 0.75,
+				"clusterImageName": "Laubbaum.png",
+				"clusterImageScale": 0.75,
+				"clusterTextType": "none",
+				"legendValue": ""					
+			}
+		  },
+		  {
+		  	"conditions":{
+				"properties": {
+					"nd_art": "Findling"
+				  }
+			},
+			"style": {
+				"type": "icon",
+				"imageName": "Findling.png",
+				"imageScale": 0.5,
+				"clusterImageName": "Findling.png",
+				"clusterImageScale": 0.75,
+				"clusterTextType": "none",
+				"legendValue": ""
+			}
+		  }		  
+		]
+	},
+
+	{
+		"styleId": "S-08006",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"style": {
+				"polygonStrokeColor": [255,185,15, 0.8],
+				"polygonStrokeWidth": 2,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "arc",
+								"parameters": [
+									[0.5,0.5, 10, 0,6]
+								]
+							}
+						]
+					},
+					"lineWidth": 2,
+					"size": 25,
+					"backgroundColor": [0, 0, 0, 0],
+					"patternColor": [255,185,15, 0.8]
+				  },
+				"legendValue": "Naturpark"				
+			}
+		  }
+		]
+	},
+	
+	{
+		"styleId": "S-08007",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"style": {
+				"polygonStrokeColor": [238,44,44, 0.8],
+				"polygonStrokeWidth": 2,
+				"polygonFillColor": [238,44,44, 0.2],
+				"polygonStrokeCap": "round",
+				"labelField": "gebietsnummer",
+				"textFillColor": [238,44,44, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 3,
+				"textOffsetY": 0,
+				"textOffsetX": 0,
+				"legendValue": "Naturschutzgebiet"	
+			}
+		  }
+		]
+	},
+
+	{
+		"styleId": "S-08008",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"style": {
+				"polygonStrokeColor": [205,173,0, 0.8],
+				"polygonStrokeWidth": 4,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0,0],
+									[1,1]
+								]
+							}
+						]
+					},
+					"lineWidth": 2,
+					"size": 25,
+					"backgroundColor": [0, 0, 0, 0],
+					"patternColor": [205,173,0, 0.8]
+				},
+				"labelField": "gebietsnummer",
+				"textFillColor": [205,173,0, 1],
+				"textStrokeColor": [255,255,255, 0.5],
+				"textAlign": "center",
+				"textScale": 3,
+				"legendValue": "SPA-Gebiete"				
+			}
+		  }
+		]
+	},
+
+
+	{
+		"styleId": "S-08021",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+			"style": {
+				"polygonStrokeColor": [135,206,250, 0.8],
+				"polygonStrokeWidth": 2,
+				"polygonFillColor": [135,206,250, 0.5],
+				"legendValue": "Gewässer der Überschwemmungsgebiete"				
+			}
+		  }
+		]
+	},	
+
+	{
+		"styleId": "S-08022",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+		  	"conditions":{
+				"properties": {
+					"uesg": "Erpe"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [24,116,205, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0,0.5],
+									[1,0.5]
+								]
+							}
+						]
+					},
+					"lineWidth": 4,
+					"size": 25,
+					"backgroundColor": [255,255,255, 0.2],
+					"patternColor": [24,116,205, 0.8]
+				},
+				"legendValue": "Erpe"				
+			}
+		  },
+		  {
+		  	"conditions":{
+				"properties": {
+					"uesg": "Panke"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [24,116,205, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0,0],
+									[1,1]
+								]
+							}
+						]
+					},
+					"lineWidth": 5,
+					"size": 25,
+					"backgroundColor": [255,255,255, 0.2],
+					"patternColor": [65,105,225, 0.8]
+				},
+				"legendValue": "Panke"				
+			}
+		  },
+		  {
+		  	"conditions":{
+				"properties": {
+					"uesg": "Tegeler Fliess"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [24,116,205, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0,1],
+									[1,1]
+								]
+							}
+						]
+					},
+					"lineWidth": 4,
+					"size": 25,
+					"backgroundColor": [255,255,255, 0.2],
+					"patternColor": [24,116,205, 0.8]
+				},
+				"legendValue": "Tegeler Fliess"				
+			}
+		  },
+		  {
+		  	"conditions":{
+				"properties": {
+					"uesg": "Müggelspree/Gosener Wiesen"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [24,116,205, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0,2],
+									[2,0]
+								]
+							}
+						]
+					},
+					"lineWidth": 7,
+					"size": 25,
+					"backgroundColor": [255,255,255, 0.2],
+					"patternColor": [24,116,205, 0.8]
+				},
+				"legendValue": "Müggelspree/Gosener Wiesen"				
+			}
+		  },
+		  {
+		  	"conditions":{
+				"properties": {
+					"uesg": "Untere Havel 1"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [24,116,205, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillHatch": {
+					"pattern": {
+						"draw": [
+							{
+								"type": "line",
+								"parameters": [
+									[0,2],
+									[2,0]
+								]
+							}
+						]
+					},
+					"lineWidth": 7,
+					"size": 25,
+					"backgroundColor": [76,194,255, 0.5],
+					"patternColor": [24,116,205, 0.8]
+				},
+				"legendValue": "Untere Havel I"				
+			}
+		  },
+		  {
+		  	"conditions":{
+				"properties": {
+					"uesg": "Untere Havel 2"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [65,105,225, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillHatch": {
+					"pattern": "diagonal",
+					"lineWidth": 5,
+					"size": 25,
+					"backgroundColor": [0, 0, 0, 0],
+					"patternColor": [65,105,225, 0.6]
+				},
+				"legendValue": "Untere Havel II"				
+			}
+		  }
+		]
+	},
+
+	{
+		"styleId": "S-08025",
+		"styleMultiGeomOnlyWithRule": true,
+		"rules": [
+		  {
+		  	"conditions":{
+				"properties": {
+					"zone": "I"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [0,10,255, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [76,194,255, 0.5],
+				"legendValue": "Zone I (Fassungsbereich mit Brunnengalerie)"				
+			}
+		  },
+		  {
+		  	"conditions":{
+				"properties": {
+					"zone": "II"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [0,10,255, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [255,194,76, 0.5],
+				"legendValue": "Zone II (engere Schutzzone)"				
+			}
+		  },
+		  {
+		  	"conditions":{
+				"properties": {
+					"zone": "III"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [0,10,255, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [226,255,76, 0.5],
+				"legendValue": "Zone III (nach Festsetzung durch Rechtsverordnung oder nach 46er Alliierte Anordnung)"			
+			}
+		  },
+		  {
+		  	"conditions":{
+				"properties": {
+					"zone": "III A"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [0,10,255, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [194,255,194, 0.5],
+				"legendValue": "Zone III A (nach Festsetzung durch Rechtsverordnung)"			
+			}
+		  },
+		  {
+		  	"conditions":{
+				"properties": {
+					"zone": "III B"
+				  }
+			},
+			"style": {
+				"polygonStrokeColor": [0,10,255, 0.8],
+				"polygonStrokeWidth": 1,
+				"polygonFillColor": [226,255,194, 0.5],
+				"legendValue": "Zone III B (nach Festsetzung durch Rechtsverordnung)"			
+			}
+		  }
+		]
+	},
+
+{"_comment": "Kategorie Verkehr                         -   9000-9999"},
+
+
+{"_comment": "Kategorie Wirtschaft und Finanzen         -   10000-10999"},
+
+
+{"_comment": "Kategorie Rasterdaten                     -   11000-11999"},
+
+
+{"_comment": "Kategorie Rasterdaten > Hintergrundkarten -   11000-11099"},
+{"_comment": "Kategorie Rasterdaten > K5 - Historie -   11100-11199"},
+{"_comment": "Kategorie Rasterdaten > Luftbilder -   11200-11299"},
+{"_comment": "Kategorie Rasterdaten > Digitale Orthophotos -   11300-11399"}
+
+]

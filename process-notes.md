@@ -1,0 +1,140 @@
+# Process Notes
+
+## /build
+
+### Step 0: Datenvorbereitung
+
+**Was gebaut wurde:**
+- `data/baselayers.json` erstellt — alle 16 Bundesländer mit je einem WMS-Dienst aus den jeweiligen Landesgeoportalen. URLs durch Web-Recherche der öffentlichen Geodatendienste der Länder ermittelt. Layer-Namen teils durch URL-Pfad abgeleitet — Verifikation per GetCapabilities beim tatsächlichen Einbinden empfohlen.
+- `templates/rest-services.json`, `templates/style_v3.json`, `templates/newsFeedPortalAlerts.json` aus `Portal_Allgemein/resources/` des Produktionsprojekts kopiert.
+- Verzeichnisse `data/`, `templates/`, `frontend/assets/preview-maps/` angelegt.
+- `frontend/assets/preview-maps/` noch leer — 16 Screenshots müssen manuell erstellt werden.
+
+**Verifikation durch Sebastian:** Alle 16 JPEG-Screenshots vorhanden — Ordnerstruktur vollständig.
+
+**Verständnis-Check:** "Warum baselayers.json hardcoded statt API?" → Antwort: "Ausfallsicherheit" ✓ Richtig. Deckt sich exakt mit der Entscheidung aus /spec.
+
+**Probleme:** Keine. Template-Dateien lagen in `Portal_Allgemein/resources/` (nicht direkt in `2025-0001`).
+
+---
+
+## /checklist
+
+**Build-Präferenzen:**
+- Modus: Schritt-für-Schritt — bewusste Entscheidung, Sebastian will verstehen, nicht nur bauen; Begründung: "Spätestens wenn irgendetwas hinzukommen soll, ist es besser wenn ich verstehe, was da im Einzelnen vor sich geht"
+- Verständnis-Checks: Ja — Sebastian sofort einverstanden
+- Verifikation: Ja nach jedem Item — "Einen Test nach jedem Schritt finde ich sehr sinnvoll"
+- Git: Nach jedem Item, Sebastian: "Unbedingt Git einsetzen"
+- Check-in-Kadenz: Learning-driven
+
+**Sequenzierungs-Logik:**
+- Sebastian startete mit Datenvorbereitung (baselayers.json) — richtiger Instinkt: Daten-Blocker früh erkennen
+- Bei Code-Sequenz zunächst auf Zeilen-Ebene gedacht ("Imports zuerst") — nach Nachfrage auf Komponenten-Ebene gehoben: "Server muss zuerst laufen"
+- Erkannte selbst: ohne laufenden Server kann nichts getestet werden → main.py ist Item 1
+- Gesamtsequenz (Items 0–12) ohne Widerspruch akzeptiert
+
+**Checkliste:**
+- 12 Build-Items + 1 Datenvorbereitung (Item 0)
+- Item 0: Keine Code-Aufgabe — 3 Datei-Vorbereitungen (baselayers.json, 16 OSM-Screenshots, Templates kopieren)
+- Schritt 2 in zwei Items aufgeteilt (2A: Karte + Bundesland-Auswahl; 2B: StartCenter + Zoom + Layer-Pills) — zu groß für ein Item
+- Item 8 (services.js + /api/proxy) ist das komplexeste Item — eng gekoppelt, sinnvoll zusammen
+- Geschätzte Dauer pro Item: 25–40 Minuten
+
+**Devpost-Submission:**
+- Wow-Moment klar identifiziert: Schritt 5 (Vorschau) — "Ich habe das jetzt konfiguriert und das ist es, was mich persönlich weiterbringt"
+- Key Screenshot: Vorschau-Panel mit Bundesland-Hintergrundbild
+- GitHub: Konto vorhanden, möchte Integration automatisiert — wird als Teil von Item 1 eingerichtet
+
+**Deepening Rounds:** 0 — Sebastian wollte direkt zur Checkliste. Klare, pragmatische Entscheidung nach dem Gutcheck ("klingt nachvollziehbar").
+
+**Aktives Steuern:** Sebastian hat die Datenvorbereitung selbst als erste Priorität erkannt — proaktive Risikoerkennung. Begründung für Schritt-für-Schritt war eigenständig und durchdacht. Keine passiven Zustimmungen.
+
+## /spec
+
+**Technische Entscheidungen:**
+- Stack: FastAPI (Python) + Vanilla HTML/CSS/JS + Leaflet.js 1.9.4 + SortableJS
+- Kein Frontend-Framework — bewusste Entscheidung, Wizard ist sequenzielles Formular ohne Framework-Bedarf
+- Deployment: Ionos VPS + eigene Domain (nicht Railway/Render) — Sebastian hat bestehenden VPS, kein Cold-Start, keine Nutzungslimits; sofort als professionelle Lösung priorisiert
+- CRS proj4-Strings: hardcoded Lookup-Tabelle (Option A) statt epsg.io-API → ausfallsicher
+- State-Persistenz: beforeunload-Warnung statt localStorage — reicht für Use Case, keine Komplexität
+- Vorschau-Hintergründe: statische OSM-Screenshots (16 Dateien) — einheitlicher Look, klare Lizenz
+- Desktop-first, min-width 1024px — Zielgruppe konfiguriert am PC, mobile nicht zielführend
+
+**Offene Fragen aus dem PRD, geklärt:**
+1. Default-Werkzeuge: Legende, Ansicht teilen, Messen, Koordinaten-Werkzeug, Zeichnen, WMS hinzufügen (Sebastian ergänzte Zeichnen + WMS hinzufügen)
+2. Schritt 3 (Portal-Layout) gestrichen — kein eigener Wizard-Schritt, Wizard jetzt 6 Schritte
+3. OLLAMA-Check: nicht im Kern-Scope, bleibt in "mehr Zeit"-Liste
+
+**Wizard-Architektur (Kernprinzip):** wizardState-Objekt lebt im Browser, Server hat keinen Zustand — nur 2 API-Aufrufe: /api/proxy (GetCapabilities) und /api/download (ZIP-Generierung). Sebastian bestätigte: "Der Browser ist das Gehirn."
+
+**Confidence:** Sebastian war bei allen Technologie-Entscheidungen sehr klar und schnell. Hat aktiv entschieden, nicht passiv zugestimmt. Besonders der VPS-Hinweis war sein eigener Input — proaktive Ressourcen-Einbringung.
+
+**Deepening Rounds:** 1 Runde — 4 Fragen:
+1. Browser-Reload → beforeunload (klare, schnelle Entscheidung)
+2. Proj4-Strings → Option A Lookup-Tabelle ("ausfallsicher, weil die Daten vorliegen")
+3. Vorschau-Hintergründe → OSM-Screenshots ("einheitlicher Look, keine Lizenzprobleme")
+4. Desktop vs. Mobile → Desktop-only ("wer das Masterportal einrichtet, macht das am PC")
+
+**Aufgaben vor dem Build (nicht blockierend, aber früh starten):**
+- baselayers.json: Bundesland-spezifische Hintergrundkarten recherchieren
+- 16 OSM-Screenshots erstellen
+- rest-services.json + style_v3.json aus echtem Projekt als Vorlagen sichern
+
+## /prd
+
+**Gegenüber dem Scope hinzugekommen:**
+- Kartenbasiskonfiguration als eigener Block: Zoom-Stufen (nur Maßstäbe, kein Resolution-Wert), Layer-Pills An/Aus, StartCenter per Karten-Klick — alle drei aus der echten config.json abgeleitet
+- Bundesland-Polygone als vordefinierte Auswahl (statt freiem Polygon-Zeichnen) — Sebastians eigene Idee, deutlich einfacher
+- Mehrere Bundesländer auswählbar → alle verfügbaren CRS werden zusammengeführt
+- StartCenter wird auf ausgewähltes Bundesland vorgezoomt — Verbindung zwischen Schritt 2 und Schritt 3 erkannt
+- Pflichtfelder: Projektname (Placeholder "Mein Projekt") + mindestens ein Bundesland
+- Footer als optionaler, übersprungbarer Block
+- Dummy-Logo als Blocker-Vermeidung — Sebastians proaktive Entscheidung, die Nutzer-Abbrüche verhindert
+- Layer-Auswahl: Titel + Abstract (nicht technischer Name), Drag-&-Drop-Sortierung, Suche in der Layer-Liste
+- ODIS WFS-Explorer als Referenz-Link im Dienste-Schritt
+- Fehlerbehandlung: Link auf Geoportal des gewählten Bundeslandes bei URL-Fehler
+- ZIP-Struktur: vollständiges Paket (config.json, config.js, index.html, services.json, rest-services.json, style_v3.json) mit korrekter Ordnerstruktur entsprechend der relativen Pfade in config.js
+- README.md im ZIP mit Deployment-Anleitung
+- Basemap.de als bundesweiter Standard-Hintergrund + Bundesland-spezifische Hintergrundkarten als Preset
+
+**"Was passiert wenn..."-Momente, die Sebastian überrascht haben:**
+- Mehrere Bundesländer → CRS-Konflikt: Sebastian erkannte sofort, dass Masterportal mehrere namedProjections unterstützt — kluge Antwort
+- Bundesland-Wechsel beim Zurückgehen → StartCenter zurücksetzen, Rest behalten: klare, logische Entscheidung
+- ZIP-Struktur: relativen Pfade aus config.js müssen im ZIP gespiegelt werden — Sebastian bestätigte sofort
+- KI-gestützte Filter-Konfiguration: Sebastian war begeistert von der Idee, erkannte aber selbst, dass es über den Kern-Scope hinausgeht
+
+**Scope-Guard-Momente:**
+- Filter-Werkzeug: Sebastian wollte es mit KI-Hilfe konfigurierbar machen → als Kern-Feature zurückgewiesen → für "mehr Zeit"-Liste verschoben. Keine Gegenwehr, sofortige Zustimmung.
+- "Bestehende Konfiguration bearbeiten"-Modus: Neue Idee von Sebastian → sofort als Scope-Erweiterung erkannt und für später zurückgestellt.
+
+**Deepening Rounds:** 1 Runde — Sebastian wollte eine weitere Vertiefung. Aus der Runde kamen: ZIP-README bestätigt, ZIP-Ordnerstruktur geklärt, Bundesland-spezifische Hintergrundkarten als Daten-Aufgabe identifiziert, Layer-Suche + WFS-Explorer-Link ergänzt.
+
+**Aktives Steuern:** Sehr stark. Sebastian hat an mehreren Stellen den Wizard aktiv weiterentwickelt (Bundesland-Polygone statt freiem Zeichnen, Dummy-Logo-Lösung, KI für Filter). Hat aber auch klar priorisiert, wenn Komplexität drohte zu wachsen. Die config.json aus dem realen Projekt war ein entscheidender Kontext-Beitrag.
+
+## /scope
+
+**Ideenentwicklung:** Sebastian kam mit einer bereits gut durchdachten Idee: browser-basierter Wizard zur Masterportal-Konfiguration mit Download-Output. Die Grundstruktur (Wizard → Service-Integration → Download) stand von Anfang an fest.
+
+**Schlüsselentscheidungen:**
+- Output = ZIP-Paket mit JSON-Konfigurationsdateien (nicht eine laufende Instanz) — Sebastian hat das selbst klar abgegrenzt
+- KI (OLLAMA) nur gezielt einsetzen: WMS/WFS-Parsing und optionaler Chat-Feintuning — nicht für den gesamten Wizard-Flow
+- Regionale Service-Datenbank rausgeschnitten: Sebastian erkannte selbst, dass er keine funktionierende öffentliche API kannte — proaktive Scope-Bereinigung
+- Live-Vorschau als Iframe-Mockup (kein echtes Masterportal) — realistisch und ausreichend
+
+**Pushback / Schärfung:** Die Frage "Was geniert das Tool am Ende?" hat den Output sofort geklärt. Die Frage nach der regionalen Service-API hat eine versteckte Komplexitätsfalle aufgedeckt, die Sebastian ohne Zögern aus dem Scope gestrichen hat.
+
+**Deepening Rounds:** Keine — Sebastian wollte direkt zum Dokument. Die Pflichtfragen haben bereits ausreichend Kontext geliefert.
+
+**Aktives Steuern:** Sebastian hat stark eigenverantwortlich gesteuert. Er hat die KI-Rolle selbst eingeschränkt ("nicht überall KI") und die Cuts selbst priorisiert. Keine passiven Zustimmungen — klare, begründete Entscheidungen.
+
+## /onboard
+
+**Technische Erfahrung:** Python-Grundlagen aus Kursen, kein Erfahrung mit größeren Projekten. Starke Domänenkenntnisse im Masterportal (JSON-Configs, GeoJSON, Styling, Dienste einbinden). Beginner-Level im Coding, aber kein absoluter Neuling.
+
+**Lernziele:** Möchte lernen, wie man ein Projekt strukturiert plant, bevor man mit dem Coden anfängt — insbesondere Technologieauswahl und Feature-Priorisierung. Sieht den Planungsprozess als Kernkompetenz, die er mitnehmen will.
+
+**Kreative Sensibilität:** Schätzt durchdachte, tiefe Tools (Journalit, Bild-In), reagiert aber allergisch auf verschachtelte Komplexität. Markdown-affin. KI-Tool-Enthusiast. Flüssige, gut ausgeführte Erfahrungen zählen mehr als Feature-Fülle.
+
+**SDD-Vorerfahrung:** Keine. Klassisches "erst loslaufen, dann planen"-Muster — hat mehrfach zu Neustarts geführt. Ist sich dessen bewusst und motiviert, das zu ändern.
+
+**Energie und Engagement:** Reflektiert und offen. Hat den Wert des Prozesses bereits im Onboarding erkannt ("Ich habe ehrlich gesagt jetzt schon etwas gelernt"). Kommuniziert auf Deutsch.

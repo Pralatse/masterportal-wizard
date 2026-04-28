@@ -1,0 +1,68 @@
+{
+  "globalAlerts": ["news","portal-start","inBearbeitung","nutzung"],
+
+  "alerts": {
+  	"wartung": {
+      "category": "Wartung",
+      "content": "<h4 style='font-size: 20px; color=red'>Wartung</h1></br></br>Liebe Nutzerinnen und Nutzer,</br></br>Am 25.05.2025 finden ab 15Uhr Wartungsarbeiten statt.</br></br>Ihr GeoSPin-Team",
+	  "displayFrom": "2025-08-06 05:00",
+      "displayUntil": "2025-09-28 23:59",
+      "creationDate": "01/09/22",
+      "mustBeConfirmed": true,
+      "once": true	
+	},
+  	"news": {
+	  "category": "GeoSPin-Erweiterung",
+      "content": "<b>Daten hinzugefügt:</b></br>- Sitemap (Wo liegen welche Daten!)</br></br>- Gebäudealter der Wohngebäude (unter Stadtraum)</br>- Gebäudealter 1992/1993 (unter Stadtraum)</br>- die Adressenpunkte und Postleitzahlen verschoben (unter Stadtraum)</br>- ÜK50 (1:50 000; unter Übersichtskarten)</br>- Luftbild DOP 2025 (als Hintergrundkarte)</br>- Hintergrundkarte geändert (Basemap mit ALKIS ab Maßstab 1:2.000)</br></br>- Übergeordnetes Straßennetz Bestand (unter Verkehr)</br>- Bodenrichtwerte von 2008-2025 (alle mit Sachdaten)</br></br><b>und</b></br>Filter gibt es jetzt (rechtes Menü, ganz unten)</br>für Bodenrichtwerte 2022 und 2025</br></br><b>sowie</b></br>die Legenden und Attribute wurden hinsichtlich Lesbarkeit und Einheitlichkeit optimiert. Sind noch Unstimmigkeiten oder Fehler, lasst es uns wissen. Danke. :-)",
+	  "displayFrom": "2025-08-18 05:00",
+      "displayUntil": "2025-09-26 23:59",
+      "creationDate": "22.08.2025",
+      "mustBeConfirmed": true,
+	  "once": true		
+	},	
+    "portal-start":{
+      "displayClass": "info",
+      "category": "WERTERMITTLUNG",
+      "content": "<img src='./resources/img/BA_Spandau_GeoSPin_Start_20250604.png' alt='' width='450' height='388'>",
+      "once": false
+    },
+    "inBearbeitung": {
+      "displayClass": "Achtung",
+      "category": "Portal ist weiterhin in Bearbeitung!",
+      "content": "Bei Fehlern oder Wünschen bitte uns eine Rückmeldung geben!<br>Unter Kontakt (untere Zeile) oder sprecht uns einfach an.<br><br><b>Viel Spaß.</b><br><br>PS: In Bearbeitung sind das Drucken, 3D, Schrägbilder.",
+      "once": false
+    },	
+	"nutzung":{
+	  "displayClass": "info",
+	  "category": "Information",
+	  "content": "<H4 style='text-align: center;'>Nutzungs- und Zugriffsbedingungen</H4></br>Es gelten keine Zugriffsbeschränkungen. Für die Nutzung der Daten ist die Datenlizenz Deutschland - Zero - Version 2.0 anzuwenden. Die Lizenz ist über <a href='https://www.govdata.de/dl-de/zero-2-0' target='_blank'>https://www.govdata.de/dl-de/zero-2-0</a> abrufbar.",
+	  "once": false
+	},
+	 "fhh-panorama": {
+      "category": "info",
+      "title": "Nutzerumfrage 360°-Panoramabilder",
+      "content": "Wie nutzen Sie die 360°-Panoramabilder? Das möchten wir von Ihnen erfahren!<br> Nehmen Sie gerne an unserer Umfrage teil. Die Befragung dauert ca. 5 Minuten.<br><br>Folgen Sie direkt diesem Link:<br><a href='https://geowerkstatthamburg.limesurvey.net/982796?lang=de'>https://geowerkstatthamburg.limesurvey.net/982796?lang=de</a><br><br><img src='https://geofos.fhhnet.stadt.hamburg.de/Mastercode/2_24_1/img/Streetsmart.jpg' alt='LGV Panoramabild' width='250' height='226'><br>Ihre Daten werden anonym erfasst und nicht an Dritte weitergegeben.<br><br>Ihr Team LGV Befahrungsdaten",
+      "displayFrom": "2022-08-24 05:00",
+      "displayUntil": "2024-09-28 23:59",
+      "creationDate": "01/09/22",
+      "mustBeConfirmed": true,
+      "once": true
+    },	
+    "qualitätskontrolle": {
+      "displayClass": "info",
+      "category": "Portal zur Abnahme!",
+	  "title": "NOCH NICHT FERTIG!",
+      "content": "Dieses Geoportal dient der Qualitätskontrolle durch das GeoSPin-Team.<br>Es ist aufgrund von möglichen Fehlern <b>nicht</b> zur Nutzung für alltägliche oder berufliche Aufgaben geeignet!<br><br>",
+      "mustBeConfirmed": true,
+      "once": false
+    },
+    "performance": {
+      "displayClass": "info",
+      "category": "Performance-Probleme",
+      "content": "Liebe Nutzerinnen und Nutzer,</br></br>Es treten aktuell Performance-Probleme bei der Nutzung der Geobasiskarten und der DOPs auf.</br>Dataport arbeitet derzeit mit hoher Priorität an der Lösungsfindung bzw. Problembehebung.</br></br>Euer GeoSPin-Team",
+      "displayFrom": "2021-11-23 11:00",
+      "mustBeConfirmed": true,
+      "once": true
+    }
+  }
+}

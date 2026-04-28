@@ -1,0 +1,13 @@
+[
+  {
+	"id": "RS-001",
+	"name": "Komoot",
+	"url": "https://photon.komoot.io/api/?"
+  },
+  {
+	"id": "RS-002",
+	"name": "eMail",
+	"url": "mailto:geospin@ba-spandau.berlin.de?subject=Kontakt",
+	"typ": "EmailService"
+  }
+]
