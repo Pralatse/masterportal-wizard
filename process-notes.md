@@ -18,6 +18,25 @@
 
 ---
 
+### Step 1: Projektstruktur + main.py + requirements.txt + Git einrichten
+
+**Was gebaut wurde:**
+- `main.py` mit FastAPI-App, Router-Einbindung (Platzhalter), StaticFiles-Mount (`/static` → `frontend/`), Root-Route (`/` → `frontend/index.html`)
+- `requirements.txt`: fastapi, uvicorn[standard], httpx, python-multipart
+- `routers/__init__.py`, `routers/proxy.py` (Stub), `routers/download.py` (Stub)
+- `generators/__init__.py`
+- `frontend/index.html` Platzhalter-Seite
+- `.gitignore` (venv, __pycache__, *.pyc, .claude/)
+- Git initialisiert, user.name/email konfiguriert, erster Commit (34 Dateien inkl. 16 JPEGs), GitHub-Repo `pralatse/masterportal-wizard` angelegt, Push durchgeführt
+
+**Verifikation:** "es klappt perfekt. Ich sehe im Browser Masterportal Wizard — coming soon" — uvicorn startete ohne Fehler, Browser zeigte Platzhalter-Seite, GitHub-Repo mit erstem Commit vorhanden.
+
+**Verständnis-Check:** "Warum mussten proxy.py und download.py als Platzhalter angelegt werden?" → Antwort: "__init__.py reicht nicht allein" (fast richtig, aber Grund leicht korrigiert: main.py importiert diese Module direkt — fehlen sie, gibt es ImportError beim Start)
+
+**Probleme:** git config war nicht gesetzt — user.email und user.name mussten lokal konfiguriert werden (pralat85@gmx.net / pralatse). gh CLI nicht installiert — GitHub-Repo manuell über website angelegt.
+
+---
+
 ## /checklist
 
 **Build-Präferenzen:**

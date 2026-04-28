@@ -18,7 +18,7 @@
   Acceptance: Alle drei Dateien/Ordner existieren an den richtigen Stellen. `baselayers.json` hat für jedes Bundesland mindestens einen Eintrag. `preview-maps/` enthält 16 JPEG-Dateien. `templates/` enthält `rest-services.json` und `style_v3.json`.
   Verify: Ordnerstruktur prüfen — alle 3 Punkte erfüllt? Dann kann der Build beginnen.
 
-- [ ] **1. Projektstruktur + main.py + requirements.txt + Git einrichten**
+- [x] **1. Projektstruktur + main.py + requirements.txt + Git einrichten**
   Spec ref: `spec.md > File Structure` + `spec.md > Runtime & Deployment` + `spec.md > Stack`
   What to build: Vollständige Ordnerstruktur anlegen (`routers/`, `generators/`, `data/`, `templates/`, `frontend/js/`, `frontend/css/`, `frontend/assets/preview-maps/`). `requirements.txt` mit Abhängigkeiten: `fastapi`, `uvicorn[standard]`, `httpx`, `python-multipart`. `main.py` mit FastAPI-App, Router-Einbindung (als Platzhalter), statische Dateien (`frontend/`), und Root-Route (`/` → `frontend/index.html`). `frontend/index.html` als minimale Platzhalter-Seite ("Masterportal Wizard — coming soon"). `__init__.py` in `routers/` und `generators/`. Git initialisieren, `.gitignore` anlegen (venv, __pycache__, *.pyc), GitHub-Repository anlegen und erste Push durchführen.
   Acceptance: `uvicorn main:app --reload` startet ohne Fehler. `http://localhost:8000` öffnet die Platzhalter-Seite im Browser. GitHub-Repository ist angelegt und der erste Commit ist gepusht.
