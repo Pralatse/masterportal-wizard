@@ -37,6 +37,20 @@
 
 ---
 
+### Step 2: Frontend-Grundgerüst — index.html mit 6 Schritt-Panels + styles.css
+
+**Was gebaut wurde:**
+- `frontend/index.html` komplett ersetzt: Header mit `.wizard-header` + `#step-indicator`, 6 `<section>`-Elemente (`id="step-1"` bis `id="step-6"`), jede Section mit `<h2>`, Inhalts-Platzhalter, `.step-nav` mit `.nav-left`/`.nav-right`-Struktur; Schritt 1 hat nur "Weiter", Schritt 6 hat nur "Zurück", alle anderen haben beide Buttons
+- `frontend/css/styles.css` neu angelegt: Desktop-Layout (`min-width: 1024px`), professionelles Behörden-Blau (`#1a4a7a`), sticky Header, alle 6 Panels sichtbar (kein `display: none`), Button-Styling (primary + secondary), `space-between`-Layout für Navigation
+
+**Verifikation:** "es ist alles zu sehen und das Blau gefällt mir. Fehlermeldungen in rot sehe ich nicht. Nur diese Meldung: Failed to connect to ATBC background." — Browser-Erweiterungs-Meldung, kein Code-Fehler. Alle 6 Panels sichtbar, Layout funktioniert.
+
+**Verständnis-Check:** "Warum lautet der CSS-Pfad `/static/css/styles.css` statt `/css/styles.css`?" → Richtig beantwortet: "FastAPI mountet frontend/ als /static/" ✓
+
+**Probleme:** Keine. `frontend/css/`-Verzeichnis existierte noch nicht — Write-Tool legte es beim Erstellen der Datei automatisch an.
+
+---
+
 ## /checklist
 
 **Build-Präferenzen:**

@@ -24,7 +24,7 @@
   Acceptance: `uvicorn main:app --reload` startet ohne Fehler. `http://localhost:8000` öffnet die Platzhalter-Seite im Browser. GitHub-Repository ist angelegt und der erste Commit ist gepusht.
   Verify: Terminal zeigt `Application startup complete`. Browser zeigt die Platzhalter-Seite. GitHub-Repo-Seite zeigt den ersten Commit.
 
-- [ ] **2. Frontend-Grundgerüst — index.html mit 6 Schritt-Panels + styles.css**
+- [x] **2. Frontend-Grundgerüst — index.html mit 6 Schritt-Panels + styles.css**
   Spec ref: `spec.md > Frontend` + `spec.md > Wizard-Schritte & PRD-Mapping`
   What to build: `frontend/index.html` mit 6 `<section>`-Elementen (je `id="step-1"` bis `id="step-6"`). Jede Section hat: Schritt-Titel als `<h2>`, einen Inhalts-Platzhalter, "Weiter"-Button (außer Schritt 6) und "Zurück"-Button (außer Schritt 1). `frontend/css/styles.css`: Desktop-Layout (min-width 1024px), Schritt-Panels initial alle sichtbar (JS wird sie später ein-/ausblenden), grundlegendes Farbschema, Button-Styling.
   Acceptance: Alle 6 Panels sind im Browser sichtbar. Das Layout ist klar strukturiert und auf Desktop-Breite nutzbar. Buttons sind sichtbar, aber noch ohne Funktion.

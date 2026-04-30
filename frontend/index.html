@@ -4,8 +4,102 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Masterportal Wizard</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
 </head>
 <body>
-    <h1>Masterportal Wizard — coming soon</h1>
+    <header class="wizard-header">
+        <h1>Masterportal Wizard</h1>
+        <div class="step-indicator" id="step-indicator">Schritt 1 von 6</div>
+    </header>
+
+    <main class="wizard-main">
+
+        <section id="step-1" class="step-panel">
+            <h2>Schritt 1 — Willkommen &amp; Projektname</h2>
+            <div class="step-content">
+                <p class="placeholder-text">Inhalte folgen in Schritt 4</p>
+            </div>
+            <div class="step-nav">
+                <div class="nav-left"></div>
+                <div class="nav-right">
+                    <button class="btn btn-primary" id="next-1">Weiter →</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="step-2" class="step-panel">
+            <h2>Schritt 2 — Region &amp; Karteneinstellungen</h2>
+            <div class="step-content">
+                <p class="placeholder-text">Inhalte folgen in Schritt 5 &amp; 6</p>
+            </div>
+            <div class="step-nav">
+                <div class="nav-left">
+                    <button class="btn btn-secondary" id="back-2">← Zurück</button>
+                </div>
+                <div class="nav-right">
+                    <button class="btn btn-primary" id="next-2">Weiter →</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="step-3" class="step-panel">
+            <h2>Schritt 3 — Werkzeuge</h2>
+            <div class="step-content">
+                <p class="placeholder-text">Inhalte folgen in Schritt 7</p>
+            </div>
+            <div class="step-nav">
+                <div class="nav-left">
+                    <button class="btn btn-secondary" id="back-3">← Zurück</button>
+                </div>
+                <div class="nav-right">
+                    <button class="btn btn-primary" id="next-3">Weiter →</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="step-4" class="step-panel">
+            <h2>Schritt 4 — Geodatendienste</h2>
+            <div class="step-content">
+                <p class="placeholder-text">Inhalte folgen in Schritt 8</p>
+            </div>
+            <div class="step-nav">
+                <div class="nav-left">
+                    <button class="btn btn-secondary" id="back-4">← Zurück</button>
+                </div>
+                <div class="nav-right">
+                    <button class="btn btn-primary" id="next-4">Weiter →</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="step-5" class="step-panel">
+            <h2>Schritt 5 — Vorschau</h2>
+            <div class="step-content">
+                <p class="placeholder-text">Inhalte folgen in Schritt 9</p>
+            </div>
+            <div class="step-nav">
+                <div class="nav-left">
+                    <button class="btn btn-secondary" id="back-5">← Zurück</button>
+                </div>
+                <div class="nav-right">
+                    <button class="btn btn-primary" id="next-5">Weiter →</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="step-6" class="step-panel">
+            <h2>Schritt 6 — Download</h2>
+            <div class="step-content">
+                <p class="placeholder-text">Inhalte folgen in Schritt 10</p>
+            </div>
+            <div class="step-nav">
+                <div class="nav-left">
+                    <button class="btn btn-secondary" id="back-6">← Zurück</button>
+                </div>
+                <div class="nav-right"></div>
+            </div>
+        </section>
+
+    </main>
 </body>
 </html>
