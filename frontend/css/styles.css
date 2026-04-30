@@ -324,6 +324,147 @@ body {
     letter-spacing: 0.02em;
 }
 
+/* StartCenter map */
+.startcenter-section {
+    margin-top: 1.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+.startcenter-map {
+    height: 300px;
+}
+
+.startcenter-coords {
+    margin: 0.4rem 0 0;
+    font-size: 0.85rem;
+    color: #1a4a7a;
+    font-weight: 500;
+    font-family: monospace;
+    min-height: 1.2em;
+}
+
+/* Zoom levels panel */
+.zoom-panel {
+    margin-top: 1.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+.zoom-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.8rem;
+}
+
+.zoom-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: #eaf0f8;
+    border: 1px solid #b8d4ea;
+    border-radius: 4px;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: #1a4a7a;
+}
+
+.zoom-chip-remove {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #7a9bc0;
+    font-size: 1rem;
+    line-height: 1;
+    padding: 0;
+    margin-left: 2px;
+    transition: color 0.15s;
+}
+
+.zoom-chip-remove:hover {
+    color: #e53e3e;
+}
+
+.zoom-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+/* Layer-Pills toggle */
+.toggle-row {
+    margin-top: 1.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+.toggle-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.toggle-name {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.toggle-desc {
+    display: block;
+    font-size: 0.82rem;
+    color: #718096;
+    margin-top: 0.15rem;
+}
+
+.toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 42px;
+    height: 24px;
+    flex-shrink: 0;
+    margin-left: 1.5rem;
+}
+
+.toggle-input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #cbd5e0;
+    border-radius: 24px;
+    transition: background 0.2s;
+}
+
+.toggle-slider::before {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 3px;
+    top: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.2s;
+}
+
+.toggle-input:checked + .toggle-slider {
+    background: #1a4a7a;
+}
+
+.toggle-input:checked + .toggle-slider::before {
+    transform: translateX(18px);
+}
+
 /* Leaflet tooltip */
 .bundesland-tooltip {
     background: rgba(26, 74, 122, 0.88) !important;

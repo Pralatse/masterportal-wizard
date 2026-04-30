@@ -72,6 +72,36 @@
                     <p class="optional-hint">Automatisch vorgeschlagen basierend auf deiner Bundesland-Auswahl. Du kannst die Auswahl anpassen.</p>
                     <div id="crs-list" class="crs-list"></div>
                 </div>
+
+                <div id="startcenter-section" class="startcenter-section" style="display: none;">
+                    <h3 class="section-title">StartCenter <span class="optional-label">(optional)</span></h3>
+                    <p class="optional-hint">Klicke auf die Karte, um den Startmittelpunkt des Portals festzulegen.</p>
+                    <div id="map-startcenter" class="map-container startcenter-map"></div>
+                    <p id="startcenter-coords" class="startcenter-coords"></p>
+                </div>
+
+                <div class="zoom-panel">
+                    <h3 class="section-title">Zoom-Stufen</h3>
+                    <p class="optional-hint">Maßstäbe, auf die Nutzer des Portals zoomen können. Mit × einzelne Stufen entfernen.</p>
+                    <div id="zoom-chips" class="zoom-chips"></div>
+                    <div class="zoom-actions">
+                        <button class="btn btn-secondary" id="zoom-add-top">+ Stufe oben</button>
+                        <button class="btn btn-secondary" id="zoom-add-bottom">+ Stufe unten</button>
+                    </div>
+                </div>
+
+                <div class="toggle-row">
+                    <label class="toggle-label" for="layer-pills-toggle">
+                        <span class="toggle-text">
+                            <span class="toggle-name">Layer-Pills</span>
+                            <span class="toggle-desc">Zeigt auswählbare Hintergrundkarten als Schaltflächen über der Karte an.</span>
+                        </span>
+                        <span class="toggle-switch">
+                            <input type="checkbox" id="layer-pills-toggle" class="toggle-input" checked>
+                            <span class="toggle-slider"></span>
+                        </span>
+                    </label>
+                </div>
             </div>
             <div class="step-nav">
                 <div class="nav-left">

@@ -37,6 +37,23 @@
 
 ---
 
+### Step 6: Schritt 2B — StartCenter-Karte, Zoom-Stufen-Editor, Layer-Pills-Toggle
+
+**Was gebaut wurde:**
+- `frontend/js/map.js` erweitert: `mapStartCenter`/`startCenterMarker`-Variablen, `initStartCenterMap()` (zweite Leaflet-Instanz, scrollWheelZoom aktiv, Click-Handler setzt Marker + `wizardState.startCenter`, zeigt Koordinatentext), `resetStartCenter()` (entfernt Marker, löscht Koordinatenanzeige, setzt `startCenter` zurück), `updateStartCenterVisibility()` (zeigt/versteckt `#startcenter-section` basierend auf Bundesland-Auswahl), `zoomStartCenterToSelection()` (analoger Zoom für zweite Karte), `renderZoomChips()` (rendert Maßstäbe als Chips mit ×-Button, aktualisiert `wizardState.zoomLevels`), Event-Listener für zoom-add-top/zoom-add-bottom und layer-pills-toggle
+- `toggleBundesland()` aktualisiert: ruft jetzt `resetStartCenter()` + `updateStartCenterVisibility()` auf, initialisiert StartCenter-Karte mit 50ms Timeout nach Auswahl
+- `patchShowStep()`-IIFE erweitert: initialisiert jetzt auch StartCenter-Karte (wenn Bundesland gewählt) und rendert Zoom-Chips
+- `frontend/index.html` ergänzt: `#startcenter-section` (initial `display:none`) mit `#map-startcenter` und `#startcenter-coords`, `.zoom-panel` mit `#zoom-chips` + Buttons, `.toggle-row` mit Layer-Pills-Toggle (Checkbox + CSS-Slider)
+- `frontend/css/styles.css` ergänzt: `.startcenter-section`, `.startcenter-map` (300px Höhe), `.startcenter-coords` (monospace), `.zoom-panel`, `.zoom-chips`, `.zoom-chip`, `.zoom-chip-remove`, `.zoom-actions`, vollständiger Toggle-Switch (`.toggle-row`, `.toggle-label`, `.toggle-name`, `.toggle-desc`, `.toggle-switch`, `.toggle-input`, `.toggle-slider`)
+
+**Verifikation:** "1. check, 2. check, 3. check, 4. check, 5. check, 6. check, alles klappt richtig gut" — alle 6 Punkte bestätigt: StartCenter-Karte erscheint nach Bundesland-Auswahl vorgezoomt, Klick setzt Marker + Koordinaten, `wizardState.startCenter` korrekt, Bundesland-Wechsel setzt zurück, Zoom-Chips funktionieren mit +/- Buttons, Layer-Pills-Toggle aktualisiert `wizardState.layerPills`.
+
+**Verständnis-Check:** "Warum wird der StartCenter auch beim Hinzufügen eines Bundeslandes zurückgesetzt?" → "Weil der vorherige Punkt außerhalb der neuen Auswahl liegen könnte" ✓ Richtig.
+
+**Probleme:** Keine.
+
+---
+
 ### Step 5: Schritt 2A — map.js: Leaflet-Karte, Bundesland-Polygone, Auswahl, CRS-Vorschlag
 
 **Was gebaut wurde:**
