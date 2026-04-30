@@ -37,6 +37,20 @@
 
 ---
 
+### Step 3: wizard.js — wizardState, Navigation, Schritt-Indikator, Validierung, beforeunload
+
+**Was gebaut wurde:**
+- `frontend/js/wizard.js` neu angelegt: vollständiges `wizardState`-Objekt (alle Felder aus dem Spec-Datenmodell inkl. tools, services, crs, footer, zoomLevels), `showStep(n)`-Funktion (setzt alle Panels auf `display:none`, zeigt nur Panel n, aktualisiert Schritt-Indikator), Event-Listener für alle 5 "Weiter"-Buttons und 5 "Zurück"-Buttons, Pflichtfeld-Validierung (Schritt 1→2: `projectName` nicht leer; Schritt 2→3: `bundeslaender.length >= 1`), `beforeunload`-Listener, initialer `showStep(1)`-Aufruf
+- `frontend/index.html` ergänzt: `<script src="/static/js/wizard.js">` vor `</body>` eingebunden
+
+**Verifikation:** "2. check, 3. check, 4. check, 5. check, läuft alles wie beschrieben" — alle 5 Punkte bestätigt: nur Schritt 1 beim Laden sichtbar, Alert bei leerem Namen, Schritt-Wechsel per Konsole funktioniert, Zurück-Navigation funktioniert, beforeunload-Warnung erscheint.
+
+**Verständnis-Check:** "Warum steht `showStep(1)` am Ende von wizard.js?" → Richtig: "Alle 6 Panels wären beim Laden sichtbar" — kein CSS versteckt die Panels, erst showStep() setzt display:none. ✓
+
+**Probleme:** Keine.
+
+---
+
 ### Step 2: Frontend-Grundgerüst — index.html mit 6 Schritt-Panels + styles.css
 
 **Was gebaut wurde:**

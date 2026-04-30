@@ -30,7 +30,7 @@
   Acceptance: Alle 6 Panels sind im Browser sichtbar. Das Layout ist klar strukturiert und auf Desktop-Breite nutzbar. Buttons sind sichtbar, aber noch ohne Funktion.
   Verify: Browser öffnen → alle 6 Schritte untereinander sichtbar. Kein JavaScript-Fehler in der Browser-Konsole (F12).
 
-- [ ] **3. wizard.js — wizardState, Navigation, Schritt-Indikator, Validierung, beforeunload**
+- [x] **3. wizard.js — wizardState, Navigation, Schritt-Indikator, Validierung, beforeunload**
   Spec ref: `spec.md > Frontend > wizard.js — State Management & Schritt-Navigation` + `spec.md > Data Model > wizardState`
   What to build: `frontend/js/wizard.js` mit: vollständigem `wizardState`-Objekt (alle Felder aus dem Spec-Datenmodell), `showStep(n)`-Funktion (blendet alle Panels außer Panel n aus), "Weiter"-Button-Handler mit Pflichtfeld-Checks (Schritt 1→2: `projectName` nicht leer; Schritt 2→3: `bundeslaender.length >= 1`), "Zurück"-Button-Handler, Schritt-Indikator ("Schritt 2 von 6") der bei jedem Schritt-Wechsel aktualisiert wird, `beforeunload`-Event-Listener der warnt sobald `projectName` oder `bundeslaender` befüllt sind. Script-Tag in `index.html` einbinden.
   Acceptance: Klick auf "Weiter" in Schritt 1 ohne Namen → Schritt-Wechsel wird blockiert. Klick auf "Weiter" mit Namen → Schritt 2 erscheint, Indikator zeigt "Schritt 2 von 6". "Zurück" bringt zum vorherigen Schritt zurück. Browser-Tab schließen nach Namenseingabe → Browser-Warnung erscheint.
