@@ -54,7 +54,7 @@
   Acceptance: Bundesland auswählen → StartCenter-Karte zoomt auf dieses Bundesland. Klick auf Karte → Marker erscheint, Koordinaten werden angezeigt. Bundesland wechseln → Marker verschwindet, `startCenter` zurückgesetzt. Zoom-Stufen sind als Liste sichtbar und erweiterbar. Layer-Pills-Toggle wechselt zwischen Ein/Aus.
   Verify: Bayern auswählen → StartCenter-Karte zeigt Bayern. Auf Karte klicken → Marker erscheint. Konsole: `wizardState.startCenter` zeigt `{lat: ..., lng: ...}`. Bundesland ändern → `startCenter` wieder `{lat: null, lng: null}`.
 
-- [ ] **7. Schritt 3 — Werkzeuge-Toggles mit Beschreibungen**
+- [x] **7. Schritt 3 — Werkzeuge-Toggles mit Beschreibungen**
   Spec ref: `spec.md > Data Model > wizardState.tools` + `prd.md > Epic 4`
   What to build: Schritt-3-Panel mit Toggle-Schaltern für alle 10 Werkzeuge: Legende, Ansicht teilen, WMS hinzufügen, Datei-Import, Maßstabsschalter, Koordinaten-Werkzeug, Messen, Zeichnen, Pufferanalyse, PDF-Druck. Jeder Toggle zeigt: Werkzeugname + Kurzbeschreibung (1 Satz). Default-Zustände aus `wizardState.tools` (6 an, 4 aus). PDF-Druck-Toggle mit sichtbarem Warnhinweis: "Erfordert zusätzliche Server-Einrichtung (mapfish + Tomcat)". Klick auf Toggle aktualisiert sofort `wizardState.tools`.
   Acceptance: Alle 10 Werkzeuge als Toggles sichtbar. 6 sind standardmäßig aktiv (grün), 4 inaktiv (grau). PDF-Druck hat Warnhinweis. Klick auf Toggle wechselt den Zustand und aktualisiert `wizardState`.

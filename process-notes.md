@@ -37,6 +37,21 @@
 
 ---
 
+### Step 7: Schritt 3 — Werkzeuge-Toggles mit Beschreibungen
+
+**Was gebaut wurde:**
+- `frontend/js/tools.js` neu angelegt: `TOOLS_CONFIG`-Array mit allen 10 Werkzeugen (key, name, desc; pdfPrint zusätzlich mit `warning`-Feld), `renderToolsPanel()` rendert dynamisch `.tool-item`-Divs mit Toggle-Switches (`.toggle-label`/`.toggle-switch`/`.toggle-input`/`.toggle-slider` — wiederverwendete CSS-Klassen aus Item 6), Event-Listener setzt `wizardState.tools[key]` bei jedem Toggle-Klick, Warntext für pdfPrint als `<p class="tool-warning">`, einmaliger Aufruf `renderToolsPanel()` beim Script-Load
+- `frontend/index.html` step-3-Panel ersetzt: Platzhalter durch Welcome-Text + `<div id="tools-list" class="tools-list">`, `<script src="/static/js/tools.js">` eingebunden
+- `frontend/css/styles.css` ergänzt: `.tools-list` (flex column), `.tool-item` (padding + border-bottom, letztes ohne Border), `.tool-warning` (braun-orange, italic)
+
+**Verifikation:** "1. check, 2. check, 3. check, 4. check, 5. check, alles smooth" — alle 5 Punkte bestätigt: 10 Toggles sichtbar, 6 aktiv/4 inaktiv korrekt, PDF-Druck-Warntext vorhanden, Toggle-Wechsel funktioniert, wizardState.tools in Konsole korrekt.
+
+**Verständnis-Check:** "Warum funktioniert renderToolsPanel() beim Laden, obwohl Schritt 3 versteckt ist?" → Antwort: "tools.js wartet auf ein DOMContentLoaded-Event" — teilweise richtig (Script läuft nach HTML-Parsing), aber Kern-Grund ist: #tools-list existiert von Anfang an im DOM, showStep(1) setzt nur display:none, löscht keine Elemente. Kurze Korrektur gegeben.
+
+**Probleme:** Keine.
+
+---
+
 ### Step 6: Schritt 2B — StartCenter-Karte, Zoom-Stufen-Editor, Layer-Pills-Toggle
 
 **Was gebaut wurde:**

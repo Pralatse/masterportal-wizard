@@ -465,6 +465,28 @@ body {
     transform: translateX(18px);
 }
 
+/* Tools list */
+.tools-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.tool-item {
+    padding: 0.85rem 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tool-item:last-child {
+    border-bottom: none;
+}
+
+.tool-warning {
+    margin: 0.3rem 0 0;
+    font-size: 0.82rem;
+    color: #b45309;
+    font-style: italic;
+}
+
 /* Leaflet tooltip */
 .bundesland-tooltip {
     background: rgba(26, 74, 122, 0.88) !important;
