@@ -64,6 +64,25 @@ document.getElementById('back-4').addEventListener('click', () => goBack(4));
 document.getElementById('back-5').addEventListener('click', () => goBack(5));
 document.getElementById('back-6').addEventListener('click', () => goBack(6));
 
+// Step 1 inputs → wizardState + button state
+const projectNameInput = document.getElementById('project-name');
+const next1Btn = document.getElementById('next-1');
+
+projectNameInput.addEventListener('input', () => {
+  wizardState.projectName = projectNameInput.value;
+  next1Btn.disabled = !wizardState.projectName.trim();
+});
+
+document.getElementById('footer-contact').addEventListener('input', (e) => {
+  wizardState.footer.contact = e.target.value;
+});
+document.getElementById('footer-imprint').addEventListener('input', (e) => {
+  wizardState.footer.imprint = e.target.value;
+});
+document.getElementById('footer-license').addEventListener('input', (e) => {
+  wizardState.footer.license = e.target.value;
+});
+
 window.addEventListener('beforeunload', (e) => {
   if (wizardState.projectName || wizardState.bundeslaender.length > 0) {
     e.preventDefault();

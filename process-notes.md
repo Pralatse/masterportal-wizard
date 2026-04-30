@@ -37,6 +37,22 @@
 
 ---
 
+### Step 4: Schritt 1 vollständig — Projektname, Dummy-Logo, Footer-Felder
+
+**Was gebaut wurde:**
+- `frontend/assets/logo-dummy.png` erstellt — 220×60 px blauer Platzhalter (Python-generiertes PNG, #1a4a7a)
+- `frontend/index.html` Step-1-Panel vollständig ersetzt: Willkommenstext, Projektname-Eingabefeld (Placeholder "Mein Projekt", `required-marker` *), Logo-Section mit `logo-dummy.png` + Hinweistext "Du kannst das Logo später durch dein eigenes ersetzen", Footer-Section mit drei optionalen Feldern (Kontakt-URL, Impressum-URL, Lizenz-URL) + optionaler Hinweistext; "Weiter"-Button initial `disabled`
+- `frontend/js/wizard.js` ergänzt: `projectNameInput`-Listener (aktualisiert `wizardState.projectName` + setzt `next1Btn.disabled` je nach Leerzeichen-getrimmtem Wert), drei Footer-Listener (Kontakt, Impressum, Lizenz → `wizardState.footer`)
+- `frontend/css/styles.css` ergänzt: `.btn-primary:disabled` (grau, not-allowed), `.form-group`, `.form-input` (inkl. Focus-Ring), `.required-marker`, `.logo-section`, `.logo-preview`, `.footer-section`, `.optional-hint`
+
+**Verifikation:** "1. check, 2. check, 3. check, 4. check alles da und funktioniert wie beschrieben" — Button initial grau, wird blau bei Eingabe, `wizardState.footer` in Konsole befüllbar, Eingaben bleiben beim Vor-/Zurück-Navigieren erhalten.
+
+**Verständnis-Check:** "Der Button wäre beim Laden aktiv, obwohl das Feld noch leer ist" ✓ Richtig. `disabled` im HTML setzt den Startzustand — wizard.js reagiert nur auf input-Events, nicht auf den initialen Zustand.
+
+**Probleme:** Keine. `frontend/assets/`-Verzeichnis existierte noch nicht — Python-Skript legte es mit `os.makedirs` an.
+
+---
+
 ### Step 3: wizard.js — wizardState, Navigation, Schritt-Indikator, Validierung, beforeunload
 
 **Was gebaut wurde:**

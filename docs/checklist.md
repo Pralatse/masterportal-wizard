@@ -36,7 +36,7 @@
   Acceptance: Klick auf "Weiter" in Schritt 1 ohne Namen → Schritt-Wechsel wird blockiert. Klick auf "Weiter" mit Namen → Schritt 2 erscheint, Indikator zeigt "Schritt 2 von 6". "Zurück" bringt zum vorherigen Schritt zurück. Browser-Tab schließen nach Namenseingabe → Browser-Warnung erscheint.
   Verify: Schritt 1 leer → "Weiter" blockiert (oder Warnung). Namen eingeben → Schritt 2 erscheint, Indikator zeigt "Schritt 2 von 6". Zurück → "Schritt 1 von 6". Tab schließen → Browser-Warnung.
 
-- [ ] **4. Schritt 1 vollständig — Projektname, Dummy-Logo, Footer-Felder**
+- [x] **4. Schritt 1 vollständig — Projektname, Dummy-Logo, Footer-Felder**
   Spec ref: `spec.md > Wizard-Schritte & PRD-Mapping > Schritt 1` + `prd.md > Epic 1`
   What to build: In Schritt-1-Panel: Eingabefeld für Projektname (Placeholder "Mein Projekt", Pflichtfeld, `oninput` aktualisiert `wizardState.projectName`), Hinweistext "Du kannst das Logo später durch dein eigenes ersetzen", Dummy-Logo-Vorschau (`frontend/assets/logo-dummy.png` — Platzhalterbild anlegen), drei optionale Footer-Felder (Kontakt-URL, Impressum-URL, Lizenz-URL) mit "Überspringen"-Option. Alle Eingaben spiegeln sich sofort in `wizardState`.
   Acceptance: Projektname-Feld ist sichtbar mit Placeholder. "Weiter" bleibt inaktiv solange Feld leer ist. Dummy-Logo ist sichtbar. Footer-Felder sind optional — leere Felder blockieren nicht. Eingaben landen in `wizardState` (prüfbar über Browser-Konsole: `wizardState.projectName`).

@@ -17,12 +17,39 @@
         <section id="step-1" class="step-panel">
             <h2>Schritt 1 — Willkommen &amp; Projektname</h2>
             <div class="step-content">
-                <p class="placeholder-text">Inhalte folgen in Schritt 4</p>
+                <p class="welcome-text">Masterportal Wizard — dein erstes Portal in wenigen Schritten. Beantworte 5 kurze Fragen, und wir generieren eine vollständige Konfiguration für dich.</p>
+
+                <div class="form-group">
+                    <label for="project-name">Projektname <span class="required-marker">*</span></label>
+                    <input type="text" id="project-name" class="form-input" placeholder="Mein Projekt">
+                </div>
+
+                <div class="logo-section">
+                    <img src="/static/assets/logo-dummy.png" alt="Portal-Logo Platzhalter" class="logo-preview" id="logo-preview">
+                    <p class="logo-hint">Du kannst das Logo später durch dein eigenes ersetzen.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="section-title">Footer <span class="optional-label">(optional)</span></h3>
+                    <div class="form-group">
+                        <label for="footer-contact">Kontakt-URL oder E-Mail</label>
+                        <input type="text" id="footer-contact" class="form-input" placeholder="https://beispiel.de/kontakt">
+                    </div>
+                    <div class="form-group">
+                        <label for="footer-imprint">Impressum-URL</label>
+                        <input type="text" id="footer-imprint" class="form-input" placeholder="https://beispiel.de/impressum">
+                    </div>
+                    <div class="form-group">
+                        <label for="footer-license">Lizenz-URL</label>
+                        <input type="text" id="footer-license" class="form-input" placeholder="https://beispiel.de/lizenz">
+                    </div>
+                    <p class="optional-hint">Alle Footer-Felder sind optional — du kannst sie leer lassen und direkt weitergehen.</p>
+                </div>
             </div>
             <div class="step-nav">
                 <div class="nav-left"></div>
                 <div class="nav-right">
-                    <button class="btn btn-primary" id="next-1">Weiter →</button>
+                    <button class="btn btn-primary" id="next-1" disabled>Weiter →</button>
                 </div>
             </div>
         </section>
