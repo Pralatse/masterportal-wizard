@@ -52,6 +52,22 @@
 
 ---
 
+### Step 8: Schritt 4 + /api/proxy — services.js, GetCapabilities-Backend, Layer-Liste, Drag & Drop
+
+**Was gebaut wurde:**
+- `routers/proxy.py` vollständig implementiert: Pydantic-Eingabemodell `ProxyRequest { url, type }`, URL-Validierung (http/https-Pflicht + private IP-Block via Regex), GetCapabilities-Parameter automatisch ergänzt via `urllib.parse`, `httpx.AsyncClient` mit 15s Timeout, XML-Parsing mit `xml.etree.ElementTree` — `_parse_wms()` und `_parse_wfs()` jeweils mit Namespace-Fallback (namespaced zuerst, dann plain), Fehlerbehandlung mit sprechenden HTTPException-Messages
+- `frontend/js/services.js` neu angelegt: `GEOPORTAL_LINKS`-Mapping für alle 16 Bundesländer, `_addServiceBlock()` fügt Service-Block mit Typ-Auswahl/URL-Input/Buttons dynamisch hinzu (max. 3), `_fetchLayers()` async mit Spinner + Button-Disable während Loading, Layer-Liste via `_renderLayerList()` mit Checkboxen + Drag-Handles + SortableJS-Initialisierung, Fehleranzeige + Geoportal-Link des ersten gewählten Bundeslandes, ODIS-Explorer-Link bei WFS-Diensten
+- `frontend/index.html` aktualisiert: step-4-Panel mit `#services-container` + `#add-service-btn`, SortableJS CDN vor den eigenen Scripts eingebunden, `<script src="/static/js/services.js">` am Ende
+- `frontend/css/styles.css` erweitert: `.service-block`, `.service-header`, `.service-type-select`, `.service-url-input`-Override, `.service-remove-btn`, Spinner-Animation (`@keyframes spin`), Layer-Liste (`.layer-list`, `.layer-item`, `.drag-handle`, `.layer-title`, `.layer-abstract`), Fehler/ODIS-Link-Styles
+
+**Verifikation:** "1. check, 2. check, 3. check, 4. check, 5. check, 6. check alles schick" — alle 6 Punkte bestätigt: Schritt 4 korrekt, Service-Block öffnet sich, echte WMS-URL (basemapde) liefert Layer-Liste, Drag & Drop funktioniert + wizardState korrekt, Fehlerfall zeigt Meldung, 3er-Limit blendet Button aus.
+
+**Verständnis-Check:** "Warum sendet services.js die WMS-URL an /api/proxy statt direkt?" → Antwort: "Wegen CORS und Sicherheit" ✓ Richtig. CORS-Blocker im Browser + serverseitige IP-Validierung nicht im Browser erzwingbar.
+
+**Probleme:** Keine.
+
+---
+
 ### Step 6: Schritt 2B — StartCenter-Karte, Zoom-Stufen-Editor, Layer-Pills-Toggle
 
 **Was gebaut wurde:**

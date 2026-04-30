@@ -132,7 +132,11 @@
         <section id="step-4" class="step-panel">
             <h2>Schritt 4 — Geodatendienste</h2>
             <div class="step-content">
-                <p class="placeholder-text">Inhalte folgen in Schritt 8</p>
+                <p class="welcome-text">Binde WMS- oder WFS-Dienste ein (optional). Bis zu 3 Dienste möglich — ihre Layer erscheinen im Themenbaum des Portals.</p>
+                <div id="services-container" class="services-wrapper"></div>
+                <div class="add-service-btn-wrapper">
+                    <button class="btn btn-secondary" id="add-service-btn">+ Dienst hinzufügen</button>
+                </div>
             </div>
             <div class="step-nav">
                 <div class="nav-left">
@@ -173,8 +177,10 @@
         </section>
 
     </main>
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
     <script src="/static/js/wizard.js"></script>
     <script src="/static/js/map.js"></script>
     <script src="/static/js/tools.js"></script>
+    <script src="/static/js/services.js"></script>
 </body>
 </html>
