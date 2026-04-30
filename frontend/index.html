@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Masterportal Wizard</title>
     <link rel="stylesheet" href="/static/css/styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 </head>
 <body>
     <header class="wizard-header">
@@ -57,7 +59,19 @@
         <section id="step-2" class="step-panel">
             <h2>Schritt 2 — Region &amp; Karteneinstellungen</h2>
             <div class="step-content">
-                <p class="placeholder-text">Inhalte folgen in Schritt 5 &amp; 6</p>
+                <p class="welcome-text">Klicke auf ein Bundesland, um es auszuwählen. Mehrere Bundesländer sind möglich.</p>
+
+                <div class="form-group">
+                    <label>Bundesland <span class="required-marker">*</span> <span class="optional-label">(mind. 1)</span></label>
+                    <div id="map-bundesland" class="map-container"></div>
+                    <p id="selected-bundeslaender" class="selected-summary"></p>
+                </div>
+
+                <div id="crs-panel" class="crs-panel" style="display: none;">
+                    <h3 class="section-title">Koordinatenreferenzsystem</h3>
+                    <p class="optional-hint">Automatisch vorgeschlagen basierend auf deiner Bundesland-Auswahl. Du kannst die Auswahl anpassen.</p>
+                    <div id="crs-list" class="crs-list"></div>
+                </div>
             </div>
             <div class="step-nav">
                 <div class="nav-left">
@@ -129,5 +143,6 @@
 
     </main>
     <script src="/static/js/wizard.js"></script>
+    <script src="/static/js/map.js"></script>
 </body>
 </html>

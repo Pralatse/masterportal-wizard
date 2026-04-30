@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Bayern" },
+      "geometry": { "type": "Polygon", "coordinates": [[[9.09,47.28],[13.84,47.28],[13.84,50.56],[9.09,50.56],[9.09,47.28]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Niedersachsen" },
+      "geometry": { "type": "Polygon", "coordinates": [[[6.65,51.30],[11.60,51.30],[11.60,53.90],[6.65,53.90],[6.65,51.30]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Baden-Württemberg" },
+      "geometry": { "type": "Polygon", "coordinates": [[[7.51,47.53],[10.50,47.53],[10.50,49.79],[7.51,49.79],[7.51,47.53]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Nordrhein-Westfalen" },
+      "geometry": { "type": "Polygon", "coordinates": [[[5.87,50.32],[9.46,50.32],[9.46,52.53],[5.87,52.53],[5.87,50.32]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Brandenburg" },
+      "geometry": { "type": "Polygon", "coordinates": [[[11.27,51.36],[14.77,51.36],[14.77,53.56],[11.27,53.56],[11.27,51.36]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Mecklenburg-Vorpommern" },
+      "geometry": { "type": "Polygon", "coordinates": [[[10.60,53.10],[14.42,53.10],[14.42,54.70],[10.60,54.70],[10.60,53.10]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Hessen" },
+      "geometry": { "type": "Polygon", "coordinates": [[[7.77,49.40],[10.24,49.40],[10.24,51.66],[7.77,51.66],[7.77,49.40]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Sachsen-Anhalt" },
+      "geometry": { "type": "Polygon", "coordinates": [[[10.56,50.93],[13.18,50.93],[13.18,53.05],[10.56,53.05],[10.56,50.93]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Rheinland-Pfalz" },
+      "geometry": { "type": "Polygon", "coordinates": [[[6.11,48.97],[8.51,48.97],[8.51,50.94],[6.11,50.94],[6.11,48.97]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Sachsen" },
+      "geometry": { "type": "Polygon", "coordinates": [[[11.87,50.17],[15.04,50.17],[15.04,51.69],[11.87,51.69],[11.87,50.17]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Schleswig-Holstein" },
+      "geometry": { "type": "Polygon", "coordinates": [[[8.00,53.88],[11.00,53.88],[11.00,55.10],[8.00,55.10],[8.00,53.88]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Thüringen" },
+      "geometry": { "type": "Polygon", "coordinates": [[[9.88,50.20],[12.65,50.20],[12.65,51.65],[9.88,51.65],[9.88,50.20]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Saarland" },
+      "geometry": { "type": "Polygon", "coordinates": [[[6.36,49.11],[7.40,49.11],[7.40,49.64],[6.36,49.64],[6.36,49.11]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Hamburg" },
+      "geometry": { "type": "Polygon", "coordinates": [[[9.72,53.41],[10.33,53.41],[10.33,53.74],[9.72,53.74],[9.72,53.41]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Bremen" },
+      "geometry": { "type": "Polygon", "coordinates": [[[8.48,53.01],[9.00,53.01],[9.00,53.63],[8.48,53.63],[8.48,53.01]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Berlin" },
+      "geometry": { "type": "Polygon", "coordinates": [[[13.10,52.35],[13.76,52.35],[13.76,52.68],[13.10,52.68],[13.10,52.35]]] }
+    }
+  ]
+}

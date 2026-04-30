@@ -12,4 +12,5 @@ app.include_router(download.router, prefix="/api")
 def root():
     return FileResponse("frontend/index.html")
 
+app.mount("/data", StaticFiles(directory="data"), name="data")
 app.mount("/static", StaticFiles(directory="frontend"), name="static")

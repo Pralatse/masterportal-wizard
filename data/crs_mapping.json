@@ -1,0 +1,72 @@
+{
+  "Bayern": [
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:25833", "title": "UTM 33N (ETRS89)", "proj4": "+proj=utm +zone=33 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": false },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Niedersachsen": [
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Baden-Württemberg": [
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Nordrhein-Westfalen": [
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Brandenburg": [
+    { "epsg": "EPSG:25833", "title": "UTM 33N (ETRS89)", "proj4": "+proj=utm +zone=33 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": false },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Mecklenburg-Vorpommern": [
+    { "epsg": "EPSG:25833", "title": "UTM 33N (ETRS89)", "proj4": "+proj=utm +zone=33 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": false },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Hessen": [
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Sachsen-Anhalt": [
+    { "epsg": "EPSG:25833", "title": "UTM 33N (ETRS89)", "proj4": "+proj=utm +zone=33 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": false },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Rheinland-Pfalz": [
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Sachsen": [
+    { "epsg": "EPSG:25833", "title": "UTM 33N (ETRS89)", "proj4": "+proj=utm +zone=33 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": false },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Schleswig-Holstein": [
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Thüringen": [
+    { "epsg": "EPSG:25833", "title": "UTM 33N (ETRS89)", "proj4": "+proj=utm +zone=33 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": false },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Saarland": [
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Hamburg": [
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Bremen": [
+    { "epsg": "EPSG:25832", "title": "UTM 32N (ETRS89)", "proj4": "+proj=utm +zone=32 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ],
+  "Berlin": [
+    { "epsg": "EPSG:25833", "title": "UTM 33N (ETRS89)", "proj4": "+proj=utm +zone=33 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs", "primary": true },
+    { "epsg": "EPSG:4326",  "title": "WGS 84 (geographisch)", "proj4": "+proj=longlat +datum=WGS84 +no_defs", "primary": false }
+  ]
+}

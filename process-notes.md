@@ -37,6 +37,24 @@
 
 ---
 
+### Step 5: Schritt 2A — map.js: Leaflet-Karte, Bundesland-Polygone, Auswahl, CRS-Vorschlag
+
+**Was gebaut wurde:**
+- `main.py` ergänzt: `app.mount("/data", StaticFiles(directory="data"), name="data")` — damit kann der Browser `data/` per fetch() erreichen
+- `data/crs_mapping.json` erstellt — alle 16 Bundesländer mit EPSG-Codes, proj4-Strings und primary-Flag (UTM 32N für westliche, UTM 33N für östliche Bundesländer; WGS 84 immer optional)
+- `data/bundeslaender.geojson` erstellt — 16 vereinfachte Rechteck-Polygone in GeoJSON-Format; Renderreihenfolge nach Fläche (Bayern zuerst, Berlin/HH/HB zuletzt), damit kleine Bundesländer durch Click-Priorität erreichbar sind
+- `frontend/js/map.js` neu angelegt: Leaflet-Karte mit OSM-Tiles auf Deutschland zentriert (lat 51.2, lng 10.4, zoom 6), GeoJSON-Polygone laden und rendern, Click-Toggle (selected/default Stil), Hover-Effekt, Tooltip mit Bundesland-Name, `wizardState.bundeslaender` aktualisieren, Zoom auf Auswahl per `fitBounds()`, CRS aus `crs_mapping.json` laden und deduplizieren, CRS-Panel rendern mit Checkboxen, `wizardState.crs.available/selected/primary` befüllen, StartCenter-Reset bei Bundesland-Wechsel, `showStep`-Wrapper für verzögerte Karten-Initialisierung
+- `frontend/index.html` ergänzt: Leaflet CSS + JS CDN in `<head>`, step-2 Panel ersetzt (Kartencontainer, selected-summary, CRS-Panel mit crs-list), `<script src="/static/js/map.js">` eingebunden
+- `frontend/css/styles.css` ergänzt: `.map-container` (420px Höhe), `.selected-summary`, `.crs-panel`, `.crs-list`, `.crs-item`, `.crs-label`, `.crs-checkbox`, `.crs-epsg`, `.crs-title`, `.crs-badge`, `.bundesland-tooltip`
+
+**Verifikation:** "1. check, 2. check, 3. check, 4. check alles wie beschrieben. Richtig cool" — alle 4 Punkte bestätigt: Schritt 1 → 2 Navigation funktioniert, Karte sichtbar, Bayern-Klick → Hervorhebung + CRS-Panel mit EPSG:25832 primär, wizardState.bundeslaender korrekt in Konsole.
+
+**Verständnis-Check:** "Leaflet braucht einen sichtbaren Container" ✓ Richtig. Leaflet liest offsetWidth/offsetHeight beim Start — ist der Container display:none, berechnet die Karte Dimensionen von 0×0.
+
+**Probleme:** Keine. Vereinfachte Rechteck-Polygone statt BKG VG250-Daten — für den Wizard ausreichend, Klick-Funktionalität korrekt durch Renderreihenfolge (große Bundesländer zuerst, kleine zuletzt).
+
+---
+
 ### Step 4: Schritt 1 vollständig — Projektname, Dummy-Logo, Footer-Felder
 
 **Was gebaut wurde:**

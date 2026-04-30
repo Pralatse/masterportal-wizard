@@ -236,3 +236,101 @@ body {
     color: #94a3b8;
     font-style: italic;
 }
+
+/* Map container */
+.map-container {
+    height: 420px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 0.35rem;
+}
+
+.selected-summary {
+    margin: 0.5rem 0 0;
+    font-size: 0.875rem;
+    color: #1a4a7a;
+    font-weight: 500;
+    min-height: 1.3em;
+}
+
+/* CRS panel */
+.crs-panel {
+    margin-top: 1.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+.crs-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 0.8rem;
+}
+
+.crs-item {
+    padding: 0.6rem 0.8rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 5px;
+    transition: border-color 0.15s ease;
+}
+
+.crs-item:has(.crs-checkbox:checked) {
+    border-color: #1a4a7a;
+    background: #eaf0f8;
+}
+
+.crs-label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+}
+
+.crs-checkbox {
+    width: 16px;
+    height: 16px;
+    accent-color: #1a4a7a;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.crs-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.crs-epsg {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #1a4a7a;
+}
+
+.crs-title {
+    font-size: 0.875rem;
+    color: #4a5568;
+}
+
+.crs-badge {
+    background: #1a4a7a;
+    color: white;
+    font-size: 0.72rem;
+    padding: 0.1rem 0.5rem;
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+/* Leaflet tooltip */
+.bundesland-tooltip {
+    background: rgba(26, 74, 122, 0.88) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 4px !important;
+    font-size: 0.8rem !important;
+    padding: 2px 8px !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;
+}
