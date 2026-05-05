@@ -791,6 +791,75 @@ body {
     margin: 0;
 }
 
+/* Download (Schritt 6) */
+.download-summary {
+    margin-bottom: 1.2rem;
+}
+
+.download-summary-table {
+    border-collapse: collapse;
+    font-size: 0.875rem;
+    width: 100%;
+    max-width: 420px;
+}
+
+.download-summary-table td {
+    padding: 0.3rem 0.6rem 0.3rem 0;
+    color: #4a5568;
+}
+
+.download-summary-table td:first-child {
+    color: #718096;
+    width: 160px;
+}
+
+.download-action {
+    margin-bottom: 1.5rem;
+}
+
+.btn-download {
+    font-size: 1rem;
+    padding: 0.7rem 2rem;
+}
+
+.download-status {
+    margin: 0.5rem 0 0;
+    font-size: 0.875rem;
+    min-height: 1.3em;
+}
+
+.download-success {
+    color: #276749;
+    font-weight: 500;
+}
+
+.download-error {
+    color: #c53030;
+}
+
+.download-info-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 0.9rem 1.1rem;
+    font-size: 0.85rem;
+    color: #4a5568;
+}
+
+.download-file-list {
+    margin: 0.5rem 0 0;
+    padding-left: 1.2rem;
+    line-height: 1.9;
+}
+
+.download-file-list code {
+    font-size: 0.82rem;
+    background: #eaf0f8;
+    padding: 0.1rem 0.4rem;
+    border-radius: 3px;
+    color: #1a4a7a;
+}
+
 /* Leaflet tooltip */
 .bundesland-tooltip {
     background: rgba(26, 74, 122, 0.88) !important;

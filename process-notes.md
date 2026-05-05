@@ -68,6 +68,32 @@
 
 ---
 
+### Step 10: Generatoren + /api/download + download.js — vollständiger ZIP-Download
+
+**Was gebaut wurde:**
+- `generators/config_json.py`: erzeugt `config.json` mit `portalConfig` (mapView inkl. CRS + Zoom-Optionen, tools im secondaryMenu, tree-Abschnitt, portalFooter als `urls`-Array) und `layerConfig` (baselayer: Basemap.de + bundeslandspezifische IDs; subjectlayer: Nutzer-Layer-IDs). Akzeptiert `baselayers` und `rest_services` als Parameter — Komoot-Such-ID wird dynamisch per URL-Matching aus `rest-services.json` gelesen statt hardcoded zu sein.
+- `generators/config_js.py`: erzeugt `config.js` mit `namedProjections`. Fix: `wizardState.crs.selected` enthält EPSG-Strings, die vollständigen CRS-Objekte (inkl. proj4) stecken in `wizardState.crs.available` — Cross-Lookup nötig.
+- `generators/services_json.py`: Basemap.de-Hardcode (farbe/grau) + bundeslandspezifische Layer aus `baselayers.json` + selektierte Nutzer-Layer aus `wizardState.services[].layers`. Layer-IDs mit "user_"-Präfix, Sonderzeichen durch "_" ersetzt. WFS bekommt `featureType` statt `layers`.
+- `generators/index_html.py`: simpel — Standard-Masterportal-HTML mit `projectName` als `<title>`.
+- `generators/readme_md.py`: Deployment-Anleitung mit Ordnerstruktur, Hinweis auf `mastercode/`-Verzeichnisebene, Konfigurationsübersicht-Tabelle.
+- `routers/download.py`: lädt `baselayers.json` + alle Templates, ruft alle Generatoren auf, baut ZIP in Memory (`io.BytesIO` + `zipfile.ZipFile`), gibt `Response` mit `application/zip` zurück.
+- `frontend/js/download.js`: POST auf `/api/download`, Lade-Zustand am Button, Blob-Download via `<a>`-Element, Fehleranzeige. Patches `window.showStep` (wie `preview.js`) um Zusammenfassung bei Schritt-6-Öffnung zu aktualisieren.
+- `frontend/index.html` Step-6-Panel: Zusammenfassungstabelle, Download-Button, Info-Box mit ZIP-Inhalt. `download.js` als letztes Script eingebunden.
+- `frontend/css/styles.css`: Download-spezifische Styles (`.download-summary-table`, `.btn-download`, `.download-status`, `.download-success/.error`, `.download-info-box`, `.download-file-list`).
+
+**Verifikation:** ZIP wird heruntergeladen. `config.json` enthält korrekten `layerConfig`-Abschnitt mit Layer-IDs. `services.json` enthält Basemap.de + eingebundene Nutzer-Layer. Download funktioniert stabil.
+
+**Bugs während Build:**
+1. `config_js.py` crashte mit `AttributeError: 'str' object has no attribute 'get'` — `wizardState.crs.selected` enthält Strings, nicht Objekte. Fix: `available`-Array für Lookup verwenden.
+2. `config.json` enthielt zunächst kein `layerConfig` → Layer im Themenbaum unsichtbar. Fix: `layerConfig.baselayer/subjectlayer.elements` mit allen generierten IDs ergänzt.
+3. `serviceId` für Komoot-Suche war hardcoded — Fix: Generator liest ID dynamisch aus `rest-services.json` via URL-Pattern-Matching (`"komoot"` in URL).
+
+**Verständnis-Check:** "Warum müssen Layer-IDs in layerConfig stehen, obwohl sie schon in services.json sind?" → Antwort: "services.json = Pool, layerConfig = Themenbaum" ✓ Richtig. services.json definiert den verfügbaren Katalog; layerConfig bestimmt was im Themenbaum erscheint.
+
+**Sebastian flagged:** Zwei praxisrelevante Architektur-Lücken (layerConfig, REST-Service-ID-Sync) — starkes Masterportal-Domänenwissen angewendet.
+
+---
+
 ### Step 9: Schritt 5 — Vorschau-Mockup mit Bundesland-Hintergrundbild
 
 **Was gebaut wurde:**

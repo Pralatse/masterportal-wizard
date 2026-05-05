@@ -179,7 +179,22 @@
         <section id="step-6" class="step-panel">
             <h2>Schritt 6 — Download</h2>
             <div class="step-content">
-                <p class="placeholder-text">Inhalte folgen in Schritt 10</p>
+                <p class="welcome-text">Deine Konfiguration ist fertig. Klicke auf den Button, um ein ZIP mit allen Masterportal-Konfigurationsdateien herunterzuladen.</p>
+                <div id="download-summary" class="download-summary"></div>
+                <div class="download-action">
+                    <button class="btn btn-primary btn-download" id="download-btn">Konfiguration herunterladen ↓</button>
+                    <p id="download-status" class="download-status"></p>
+                </div>
+                <div class="download-info-box">
+                    <strong>ZIP enthält:</strong>
+                    <ul class="download-file-list">
+                        <li><code>[Projektname]/config.json</code> — Haupt-Portalkonfiguration</li>
+                        <li><code>[Projektname]/config.js</code> — CRS und Pfade</li>
+                        <li><code>[Projektname]/index.html</code> — Einstiegsseite</li>
+                        <li><code>Portal_Allgemein/resources/services.json</code> — Layer-Dienste</li>
+                        <li><code>README.md</code> — Deployment-Anleitung</li>
+                    </ul>
+                </div>
             </div>
             <div class="step-nav">
                 <div class="nav-left">
@@ -196,5 +211,6 @@
     <script src="/static/js/tools.js"></script>
     <script src="/static/js/services.js"></script>
     <script src="/static/js/preview.js"></script>
+    <script src="/static/js/download.js"></script>
 </body>
 </html>
