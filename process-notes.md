@@ -68,6 +68,21 @@
 
 ---
 
+### Step 9: Schritt 5 — Vorschau-Mockup mit Bundesland-Hintergrundbild
+
+**Was gebaut wurde:**
+- `frontend/js/preview.js` neu angelegt: `renderPreview()` liest `wizardState.bundeslaender[0]` → `.toLowerCase() + '.jpg'` als Hintergrundbild-URL, sammelt selektierte Layer aus `wizardState.services[].layers` für die linke Seitenleiste, filtert `TOOLS_CONFIG` (aus tools.js) gegen `wizardState.tools` für die rechte Seitenleiste; IIFE am Ende überschreibt `window.showStep` (Monkey-Patch) damit `renderPreview()` bei jedem Wechsel zu Schritt 5 ausgelöst wird
+- `frontend/index.html` step-5-Panel ersetzt: Platzhalter durch `.preview-info-box` (automatisch konfiguriert), `.preview-mockup` als Drei-Spalten-Flex (linke Sidebar + Karte + rechte Sidebar), statische Shell-Elemente (`#preview-layer-list`, `#preview-map-area`, `#preview-tools-sidebar`), `<script src="/static/js/preview.js">` eingebunden
+- `frontend/css/styles.css` erweitert: ~100 Zeilen Preview-Styles — `.preview-mockup` (460px Höhe, flex-row), `.preview-sidebar-left/.right`, `.preview-search-bar`, `.preview-section-label`, `.preview-layer-list/.item`, `.preview-map-area` (background center/cover), `.preview-map-hint` (dunkles Semi-Overlay), `.preview-tool-item`, `.preview-empty`
+
+**Verifikation:** "Alles check ✓" — Bundesland-Bild erscheint, Tools rechts, Layer-Namen links, alle 4 Punkte in Ordnung.
+
+**Verständnis-Check:** "Warum findet goNext() die gepatchte showStep?" → Antwort: "Global scope lookup" ✓ Richtig. showStep ist ein globaler Name — JavaScript sucht ihn bei jedem Aufruf neu in window. Nach dem Überschreiben durch das IIFE findet jeder spätere goNext-Aufruf automatisch die neue Version.
+
+**Probleme:** Keine.
+
+---
+
 ### Step 6: Schritt 2B — StartCenter-Karte, Zoom-Stufen-Editor, Layer-Pills-Toggle
 
 **Was gebaut wurde:**

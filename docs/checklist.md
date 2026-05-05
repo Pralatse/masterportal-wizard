@@ -66,7 +66,7 @@
   Acceptance: Gültige WMS-URL eingeben → Lade-Indikator erscheint → Layer-Liste mit Titeln und Abstracts. Layer können abgewählt werden. Reihenfolge per Drag & Drop änderbar. Ungültige URL → Fehlermeldung + Geoportal-Link. Max. 3 Dienste: "+"-Button verschwindet nach dem dritten.
   Verify: Öffentliche WMS-URL eingeben (z.B. ein bekannter Dienst) → Layer erscheinen. Layer per Drag & Drop umsortieren → `wizardState.services[0].layers` Reihenfolge in Konsole prüfen. 3 Dienste hinzufügen → "+"-Button verschwindet. Falschen URL eingeben → Fehlermeldung erscheint.
 
-- [ ] **9. Schritt 5 — Vorschau-Mockup mit Bundesland-Hintergrundbild**
+- [x] **9. Schritt 5 — Vorschau-Mockup mit Bundesland-Hintergrundbild**
   Spec ref: `spec.md > Wizard-Schritte & PRD-Mapping > Schritt 5` + `prd.md > Epic 6`
   What to build: Schritt-5-Panel als statisches Layout-Mockup: linke Seitenleiste (ausgeklappt) mit Themenbaum-Platzhalter + den eingebundenen Layer-Namen aus `wizardState.services`, Suchleiste-Platzhalter; rechte Seitenleiste (ausgeklappt) mit den aktivierten Werkzeugen aus `wizardState.tools`; Kartenfläche mit Hintergrundbild — dynamisch aus `wizardState.bundeslaender[0]` → lädt `frontend/assets/preview-maps/[bundesland].jpg`; Hinweistext: "Diese Vorschau zeigt das grobe Layout — kein echtes Masterportal". Portal-Standardkonfiguration als Info-Box: "Automatisch konfiguriert: Zoom-Buttons, Suchleiste, Themenbaum".
   Acceptance: Vorschau zeigt das korrekte Bundesland-Hintergrundbild. Layer-Namen aus Schritt 4 erscheinen in der linken Seitenleiste. Aktive Werkzeuge aus Schritt 3 erscheinen in der rechten Seitenleiste. Hinweistext ist sichtbar.
