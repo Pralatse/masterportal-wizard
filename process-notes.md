@@ -33,7 +33,7 @@
 
 **Verständnis-Check:** "Warum mussten proxy.py und download.py als Platzhalter angelegt werden?" → Antwort: "__init__.py reicht nicht allein" (fast richtig, aber Grund leicht korrigiert: main.py importiert diese Module direkt — fehlen sie, gibt es ImportError beim Start)
 
-**Probleme:** git config war nicht gesetzt — user.email und user.name mussten lokal konfiguriert werden (pralat85@gmx.net / pralatse). gh CLI nicht installiert — GitHub-Repo manuell über website angelegt.
+**Probleme:** git config war nicht gesetzt — user.email und user.name mussten lokal konfiguriert werden. gh CLI nicht installiert — GitHub-Repo manuell über website angelegt.
 
 ---
 
